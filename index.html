@@ -1,309 +1,1013 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="zh-CN">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Kai Ye</title>
-  <link rel="stylesheet" href="assets/css/styles.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kai Ye (叶凯) — Embodied AI</title>
+  <meta name="description" content="Kai Ye (叶凯) — Embodied AI Researcher. Evo-RL, RW-RL-Dataset, RoboClaw, RoboRookie, MySky." />
+  <link rel="stylesheet" href="assets/css/styles.css" />
 </head>
 <body>
-  <header class="site-header">
-    <div class="container header-inner">
-      <h1 class="site-title">&nbsp;</h1>
-      <nav class="site-nav">
-        <a href="#about">About</a>
-        <a href="#education">Education</a>
-        <a href="#publications">Publications</a>
-        <a href="#work">Work</a>
-        <a href="#projects">Projects</a>
-      </nav>
+  <!-- Sticky Editorial Navigation (Anthropic / Physical Intelligence style) -->
+  <nav class="site-nav">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="lang-en">Kai Ye</span>
+        <span class="lang-zh">叶凯 <span class="brand-sub">Kai Ye</span></span>
+      </a>
+      <div class="nav-right">
+        <div class="nav-links">
+          <a href="#research"><span class="lang-en">Research</span><span class="lang-zh">开源与研究</span></a>
+          <a href="#experience"><span class="lang-en">Experience</span><span class="lang-zh">经历</span></a>
+          <a href="#media"><span class="lang-en">Media</span><span class="lang-zh">报道与分享</span></a>
+          <a href="#publications"><span class="lang-en">Publications</span><span class="lang-zh">论文</span></a>
+          <a href="#patents"><span class="lang-en">Patents</span><span class="lang-zh">专利</span></a>
+        </div>
+        <button type="button" id="lang-toggle" class="lang-btn" aria-label="Switch language">
+          <span class="lang-en">中文</span>
+          <span class="lang-zh">EN</span>
+        </button>
+      </div>
     </div>
-  </header>
+  </nav>
 
-  <main class="container">
-    <section class="intro">
-      <div class="intro-grid">
-        <div class="intro-photo" aria-label="profile photo">
-          <img src="assets/profile.jpg" alt="profile" width="160" height="160"/>
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="eyebrow">
+              <span class="lang-en">Shanghai &middot; SJTU MINT Lab &amp; Boden AI</span>
+              <span class="lang-zh">上海 &middot; 上海交通大学 MINT Lab &amp; 博登智能</span>
+            </div>
+            <h1 class="hero-title">
+              <span class="lang-en">Bringing independent robots into everyday life, to collaborate, create, and live alongside us.</span>
+              <span class="lang-zh">让机器人走进千家万户，融入生活，与人协作共创。</span>
+            </h1>
+            <p class="hero-lead">
+              <span class="lang-en">
+                I am <strong>Kai Ye</strong>, an Embodied AI researcher at SJTU MINT Lab (Prof. Bo Zhao) and Boden AI. Previously a full-time Autonomous Driving Algorithm Engineer at YITU Technology; B.S. in Computer Science &amp; Technology from Lanzhou University and M.Phil. in Computer &amp; Information Engineering from CUHK-Shenzhen (AIRS).
+              </span>
+              <span class="lang-zh">
+                我是<strong>叶凯（Kai Ye）</strong>，从事具身智能研究。现于上海交通大学人工智能学院 MINT Lab（赵波教授团队）及博登智能担任科研助理，曾任依图科技自动驾驶算法工程师；本科毕业于兰州大学（计算机科学与技术理学学士），硕士毕业于香港中文大学（深圳）（计算机与信息工程哲学硕士，AIRS）。
+              </span>
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary lang-en" href="assets/Kye_s_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+              <a class="btn btn-primary lang-zh" href="assets/Kye_s_Resume_zh.pdf" target="_blank" rel="noopener">下载中文简历</a>
+              <a class="btn btn-secondary lang-en" href="assets/Kye_s_Resume_zh.pdf" target="_blank" rel="noopener">中文简历</a>
+              <a class="btn btn-secondary lang-zh" href="assets/Kye_s_Resume.pdf" target="_blank" rel="noopener">English CV</a>
+              <a class="btn btn-ghost" href="https://github.com/Elvin-yk" target="_blank" rel="noopener">GitHub</a>
+              <a class="btn btn-ghost" href="https://huggingface.co/datasets/MINT-SJTU/RW-RL-Dataset" target="_blank" rel="noopener">Hugging Face</a>
+              <a class="btn btn-ghost" href="https://scholar.google.com/citations?user=g90pENYAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+              <a class="btn btn-ghost" href="mailto:kaiye1@link.cuhk.edu.cn">Email</a>
+            </div>
+          </div>
+          <div class="hero-media">
+            <img src="assets/profile.jpg" alt="Kai Ye" class="portrait" />
+          </div>
         </div>
-        <div class="intro-info">
-          <p class="intro-name"><strong>Kai Ye</strong></p>
-          <p>M.Phil, Computer & Information Engineering</p>
-          <p>The Chinese University of Hong Kong, Shenzhen</p>
-        </div>
-        <div class="intro-contact">
-          <p class="intro-email"><strong>Email:</strong> kaiye1@link.cuhk.edu.cn</p>
-          <p class="intro-links">
-            <a href="https://scholar.google.com/citations?user=g90pENYAAAAJ" target="_blank" rel="noopener">Scholar</a>
-            |
-            <a href="https://github.com/elvin-yk" target="_blank" rel="noopener">GitHub</a>
-            |
-            <a class="btn btn--primary" href="assets/Kye_s_Resume.pdf" target="_blank" rel="noopener">Download CV</a>
-          </p>
+
+        <!-- Editorial Metric Strip -->
+        <div class="metrics-bar">
+          <a class="metric" href="https://github.com/Elvin-yk" target="_blank" rel="noopener">
+            <div class="metric-val">1,450+</div>
+            <div class="metric-label">
+              <span class="lang-en">GitHub Stars</span>
+              <span class="lang-zh">GitHub 开源 Stars</span>
+            </div>
+          </a>
+          <a class="metric" href="https://huggingface.co/datasets/MINT-SJTU/RW-RL-Dataset" target="_blank" rel="noopener">
+            <div class="metric-val">810K+</div>
+            <div class="metric-label">
+              <span class="lang-en">Hugging Face Downloads</span>
+              <span class="lang-zh">Hugging Face 累计下载</span>
+            </div>
+          </a>
+          <a class="metric" href="https://scholar.google.com/citations?user=g90pENYAAAAJ" target="_blank" rel="noopener">
+            <div class="metric-val">5 / 15</div>
+            <div class="metric-label">
+              <span class="lang-en">First-Author / Total Papers</span>
+              <span class="lang-zh">一作 / 全部学术论文</span>
+            </div>
+          </a>
+          <a class="metric" href="#media">
+            <div class="metric-val">3 &times; TV</div>
+            <div class="metric-label">
+              <span class="lang-en">CCTV &amp; BRTV Features</span>
+              <span class="lang-zh">央视 / 北京卫视专访</span>
+            </div>
+          </a>
         </div>
       </div>
     </section>
 
-    <section id="about" class="section-block">
-      <h2>About</h2>
-      <p>
-        I am an M.Phil student at The Chinese University of Hong Kong, Shenzhen. 
-        My research focuses on the intersection of embodied intelligence and computer vision, including dexterous manipulation and generation model.
-        My goal is to enable everyone to have an independent robot to collaborate with, create, and live together.
-      </p>
-    </section>
-
-    <section id="education" class="section-block">
-      <h2>Education</h2>
-      <div class="entries">
-        <div class="entry">
-          <div class="entry-header">
-            <div class="entry-institution">The Chinese University of Hong Kong, Shenzhen</div>
-            <div class="entry-dates">Jan. 2024 – Present</div>
+    <!-- Featured Research & Open-Source (Center-Focused Peeking Showcase Carousel) -->
+    <section id="research" class="section section--showcase">
+      <div class="container">
+        <div class="section-header section-header--row">
+          <div>
+            <div class="eyebrow">
+              <span class="lang-en">Featured Work</span>
+              <span class="lang-zh">核心开源与研究</span>
+            </div>
+            <h2>
+              <span class="lang-en">Open-Source Systems, Datasets &amp; Benchmarks</span>
+              <span class="lang-zh">代表性开源框架、数据集与评测基准</span>
+            </h2>
           </div>
-          <div class="entry-role entry-title">M.Phil, Computer & Information Engineering</div>
-          <ul class="entry-bullets">
-            <li>Supervisor: <a href="https://sse.cuhk.edu.cn/faculty/huangrui" target="_blank" rel="noopener">Prof. Rui Huang</a></li>
-            <li>Research Assistant, Shenzhen Institute of Artificial Intelligence and Robotics (Jun. 2024 – Present)</li>
-          </ul>
-        </div>
-        <div class="entry">
-          <div class="entry-header">
-            <div class="entry-institution">Lanzhou University</div>
-            <div class="entry-dates">Sep. 2018 – Jul. 2022</div>
+
+          <div class="showcase-nav-group">
+            <div class="showcase-counter" id="showcase-counter" aria-live="polite">01 / 05</div>
+            <div class="showcase-arrows">
+              <button type="button" class="arrow-btn" id="showcase-prev" aria-label="Previous project">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M10 3.5L5.5 8L10 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <button type="button" class="arrow-btn" id="showcase-next" aria-label="Next project">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M6 3.5L10.5 8L6 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
           </div>
-          <div class="entry-role entry-title">B.S., Computer Science & Technology</div>
-          <ul class="entry-bullets">
-            <li>Supervisor: <a href="https://xxxy.lzu.edu.cn/shiziduiwu/shiyanduiwu/shiyanshigongchengshi/2020/1016/144308.html" target="_blank" rel="noopener">Prof. Minqiang Yang</a></li>
-            <li>Research Assistant, UAIS Lab (Sep. 2020 – Jul. 2022)</li>
-          </ul>
         </div>
-      </div>
-    </section>
 
-    <section id="publications" class="section-block">
-      <h2>Publications</h2>
-      <div class="pub">
-        <div class="pub-thumb">
-          <img src="assets/publications/Gen2Real.jpg" alt="Gen2Real" width="140" height="90"/>
-        </div>
-        <div class="pub-info">
-          <p>
-            <strong>Gen2Real: Towards Demo-Free Dexterous Manipulation by Harnessing Generated Video</strong>
-          </p>
-          <p class="pub-authors"><strong>Kai Ye*</strong>, <span class="coauthor">Yuhang Wu*</span>, <span class="coauthor">Shuyuan Hu</span>, <span class="coauthor">Junliang Li</span>, <span class="coauthor">Meng Liu</span>, <span class="coauthor">Yongquan Chen</span>, <span class="coauthor">Rui Huang</span></p>
-          <p class="pub-venue">arXiv:2509.14178. Submitted to ICRA 2026.</p>
-          <p>
-            <a href="https://arxiv.org/abs/2509.14178" target="_blank" rel="noopener">paper</a>
-          </p>
-        </div>
-      </div>
-      <div class="pub">
-        <div class="pub-thumb">
-          <img src="assets/publications/GraspWhatYouWant.jpg" alt="Grasp What You Want" width="140" height="90"/>
-        </div>
-        <div class="pub-info">
-          <p>
-            <strong>Grasp What You Want: Embodied Dexterous Grasping System Driven by Your Voice</strong>
-          </p>
-          <p class="pub-authors"><span class="coauthor">Junliang Li*</span>, <strong>Kai Ye*</strong>, <span class="coauthor">Haolan Kang</span>, <span class="coauthor">Mingxuan Liang</span>, <span class="coauthor">Yuhang Wu</span>, <span class="coauthor">Zhenhua Liu</span>, <span class="coauthor">Huiping Zhuang</span>, <span class="coauthor">Rui Huang</span>, <span class="coauthor">Yongquan Chen</span></p>
-          <p class="pub-venue">arXiv:2412.10694. Major revision at Journal of Field Robotics (JFR).</p>
-          <p>
-            <a href="https://arxiv.org/abs/2412.10694" target="_blank" rel="noopener">paper</a>
-          </p>
+        <!-- Top Segmented Progress Bar -->
+        <div class="showcase-progress" id="showcase-progress" role="tablist" aria-label="Featured projects">
+          <button type="button" class="progress-seg is-active" data-index="0" role="tab" aria-selected="true" aria-label="1. Evo-RL">
+            <span class="progress-track"><span class="progress-fill"></span></span>
+            <span class="progress-name">01 Evo-RL</span>
+          </button>
+          <button type="button" class="progress-seg" data-index="1" role="tab" aria-selected="false" aria-label="2. RW-RL-Dataset">
+            <span class="progress-track"><span class="progress-fill"></span></span>
+            <span class="progress-name">02 RW-RL-Dataset</span>
+          </button>
+          <button type="button" class="progress-seg" data-index="2" role="tab" aria-selected="false" aria-label="3. RoboClaw">
+            <span class="progress-track"><span class="progress-fill"></span></span>
+            <span class="progress-name">03 RoboClaw</span>
+          </button>
+          <button type="button" class="progress-seg" data-index="3" role="tab" aria-selected="false" aria-label="4. RoboRookie">
+            <span class="progress-track"><span class="progress-fill"></span></span>
+            <span class="progress-name">04 RoboRookie</span>
+          </button>
+          <button type="button" class="progress-seg" data-index="4" role="tab" aria-selected="false" aria-label="5. MySky">
+            <span class="progress-track"><span class="progress-fill"></span></span>
+            <span class="progress-name">05 MySky</span>
+          </button>
         </div>
       </div>
 
-      <div class="pub">
-        <div class="pub-thumb">
-          <img src="assets/publications/FU-Dual.jpg" alt="FU-Dual" width="140" height="90"/>
-        </div>
-        <div class="pub-info">
-          <p>
-            <strong>FU-Dual: Federated Unlearning via Dual Distillation</strong>
-          </p>
-          <p class="pub-authors"><span class="coauthor">Chengyang Dong*</span>, <span class="coauthor">Hokit Fung*</span>, <strong>Kai Ye*</strong>, <span class="coauthor">Xinyang Liu</span>, <span class="coauthor">Rui Huang</span>, <span class="coauthor">Adela S.M. Lau</span>, <span class="coauthor">Guosheng Yin</span>, <span class="coauthor">Bo Liu</span></p>
-          <p class="pub-venue">Submitted to CVPR 2026.</p>
-          <p>
-            <!-- <a href="https://arxiv.org/abs/2412.10694" target="_blank" rel="noopener">paper</a> -->
-          </p>
-        </div>
-      </div> 
+      <!-- Full-Width Center-Focused Peeking Stage -->
+      <div class="showcase-viewport" id="showcase-viewport" tabindex="0" aria-roledescription="carousel" aria-label="Featured Work">
+        <div class="showcase-track" id="showcase-track">
+          <article class="showcase-slide" data-slide-index="0">
+            <div class="slide-visual slide-visual--diagram">
+              <img src="assets/featured/evo-rl.jpg" alt="Evo-RL paper method overview" draggable="false" />
+            </div>
+            <div class="slide-body">
+              <div class="card-kicker">
+                <span class="lang-en">01 &middot; First Author &middot; 882 GitHub Stars</span>
+                <span class="lang-zh">01 &middot; 一作 &middot; 882 GitHub Stars</span>
+              </div>
+              <h3>Evo-RL</h3>
+              <p>
+                <span class="lang-en">Iterative real-world robot reinforcement learning combining human-in-the-loop interventions with advantage-guided selective experience reuse, lifting attempt success rate over RECAP by 30.46%.</span>
+                <span class="lang-zh">提出结合人机实时纠偏与优势估计引导选择性经验复用的真机迭代强化学习框架，在高精度操作任务上较 RECAP 将尝试成功率提升 30.46%。</span>
+              </p>
+              <div class="card-links">
+                <a href="https://github.com/MINT-SJTU/Evo-RL" target="_blank" rel="noopener">GitHub &rarr;</a>
+                <a href="https://arxiv.org/abs/2610.13345" target="_blank" rel="noopener">arXiv:2610.13345 &rarr;</a>
+                <a href="https://MINT-SJTU.github.io/Evo-RL/" target="_blank" rel="noopener"><span class="lang-en">Project Page</span><span class="lang-zh">项目主页</span> &rarr;</a>
+              </div>
+            </div>
+          </article>
 
-      <div class="pub">
-        <div class="pub-thumb">
-          <img src="assets/publications/H-LTL.png" alt="H-LTL" width="140" height="90"/>
-        </div>
-        <div class="pub-info">
-          <p>
-            <strong>LLM-Grounded Dynamic Task Planning with Hierarchical Temporal Logic for Human-Aware Multi-Robot Collaboration</strong>
-          </p>
-          <p class="pub-authors"><span class="coauthor">Shuyuan Hu*</span>, <span class="coauthor">Tao Lin*</span>, <strong>Kai Ye</strong>, <span class="coauthor">Yang Yang</span><span class="coauthor">Tianwei Zhang</span></p>
-          <p class="pub-venue">Submitted to RA-L.</p>
-          <p>
-            <!-- <a href="https://arxiv.org/abs/2107.02494" target="_blank" rel="noopener">paper</a> -->
-          </p>
-        </div>
-      </div>
+          <article class="showcase-slide" data-slide-index="1">
+            <div class="slide-visual slide-visual--video">
+              <video class="slide-video" loop muted playsinline preload="metadata" poster="assets/featured/rw-rl-dataset-poster.jpg">
+                <source src="assets/featured/rw-rl-dataset.mp4" type="video/mp4" />
+              </video>
+            </div>
+            <div class="slide-body">
+              <div class="card-kicker">
+                <span class="lang-en">02 &middot; Flagship Dataset &middot; 780,000+ HF Downloads</span>
+                <span class="lang-zh">02 &middot; 核心数据集 &middot; Hugging Face 780,000+ 次下载</span>
+              </div>
+              <h3>RW-RL-Dataset</h3>
+              <p>
+                <span class="lang-en">One of the first 1,000+ hour multi-embodiment real-world RL datasets (9 scene domains, 30+ task templates) recording success, failure, and human-recovery trajectories, alongside RW-RL-HIL-Dataset.</span>
+                <span class="lang-zh">联合开源全球首批超 1,000 小时、覆盖多类机器人本体（9 大场景域、30+ 任务模板）的真机成功/失败/纠偏全流程强化学习数据集，获多家国内外具身媒体专题报道。</span>
+              </p>
+              <div class="card-links">
+                <a href="https://huggingface.co/datasets/MINT-SJTU/RW-RL-Dataset" target="_blank" rel="noopener">RW-RL-Dataset &rarr;</a>
+                <a href="https://huggingface.co/datasets/BodenAI/RW-RL-HIL-Dataset" target="_blank" rel="noopener">RW-RL-HIL &rarr;</a>
+              </div>
+            </div>
+          </article>
 
-      <div class="pub">
-        <div class="pub-thumb">
-          <img src="assets/publications/IEGAN.jpg" alt="Independent Encoder" width="140" height="90"/>
-        </div>
-        <div class="pub-info">
-          <p>
-            <strong>Independent Encoder for Deep Hierarchical Unsupervised Image-to-Image Translation</strong>
-          </p>
-          <p class="pub-authors"><strong>Kai Ye</strong>, <span class="coauthor">Yinru Ye</span>, <span class="coauthor">Minqiang Yang</span>, <span class="coauthor">Bin Hu</span></p>
-          <p class="pub-venue">arXiv:2107.02494.</p>
-          <p>
-            <a href="https://arxiv.org/abs/2107.02494" target="_blank" rel="noopener">paper</a>
-          </p>
-        </div>
-      </div>
+          <article class="showcase-slide" data-slide-index="2">
+            <div class="slide-visual slide-visual--video slide-visual--dark">
+              <video class="slide-video" loop muted playsinline preload="metadata" poster="assets/featured/roboclaw-poster.jpg">
+                <source src="assets/featured/roboclaw.mp4" type="video/mp4" />
+              </video>
+            </div>
+            <div class="slide-body">
+              <div class="card-kicker">
+                <span class="lang-en">03 &middot; Open-Source System &middot; 570 GitHub Stars</span>
+                <span class="lang-zh">03 &middot; 开源具身系统 &middot; 570 GitHub Stars</span>
+              </div>
+              <h3>RoboClaw</h3>
+              <p>
+                <span class="lang-en">Open-source embodied AI assistant uniting conversational workflows and a web dashboard across robot calibration, teleoperation, data collection, policy training, and real-robot deployment.</span>
+                <span class="lang-zh">开源具身智能助手，以对话式智能体与 Web 控制台打通机械臂标定、遥操作、数据采集、策略训练与真机推理全链路。</span>
+              </p>
+              <div class="card-links">
+                <a href="https://github.com/MINT-SJTU/RoboClaw" target="_blank" rel="noopener">GitHub &rarr;</a>
+              </div>
+            </div>
+          </article>
 
-      <div class="pub">
-        <div class="pub-thumb">
-          <img src="assets/publications/RetinalVesselSegmentationJounral.jpg" alt="Retinal Vessel Segmentation Journal" width="140" height="90"/>
-        </div>
-        <div class="pub-info">
-          <p>
-            <strong>Retinal Vessel Segmentation in Medical Diagnosis using Multi-scale Attention Generative Adversarial Networks</strong>
-          </p>
-          <p class="pub-authors"><span class="coauthor">Minqiang Yang</span>, <span class="coauthor">Yinru Ye</span>, <strong>Kai Ye</strong>, <span class="coauthor">Wei Zhou</span>, <span class="coauthor">Xiping Hu</span>, <span class="coauthor">Bin Hu</span></p>
-          <p class="pub-venue">Journal of Mobile Networks and Applications.</p>
-          <p>
-            <a href="https://drive.google.com/file/u/0/d/1I3f2vbV98dPhOLt1rQOKGOZqVwAmUGRz/view">paper</a>
-          </p>
-        </div>
-      </div>
+          <article class="showcase-slide" data-slide-index="3">
+            <div class="slide-visual slide-visual--video slide-visual--dark">
+              <video class="slide-video" loop muted playsinline preload="metadata" poster="assets/featured/roborookie-poster.jpg">
+                <source src="assets/featured/roborookie.mp4" type="video/mp4" />
+              </video>
+            </div>
+            <div class="slide-body">
+              <div class="card-kicker">
+                <span class="lang-en">04 &middot; First Author &middot; 7-Task Embodied Benchmark</span>
+                <span class="lang-zh">04 &middot; 一作 &middot; 7 任务具身操作基准</span>
+              </div>
+              <h3>RoboRookie</h3>
+              <p>
+                <span class="lang-en">Agent-first embodied manipulation benchmark spanning 5 hidden-state physical search tasks and 2 topological manipulation tasks (Luban Lock &amp; Interlocked Claws).</span>
+                <span class="lang-zh">构建面向真实隐匿状态物理搜寻（5 项搜寻任务）与高精度拓扑操作（鲁班锁、互锁双爪）的 Agent-First 具身操作评测基准。</span>
+              </p>
+              <div class="card-links">
+                <a href="https://github.com/Elvin-yk/RoboRookie" target="_blank" rel="noopener">GitHub &rarr;</a>
+                <a href="https://arxiv.org/abs/2612.26252" target="_blank" rel="noopener">arXiv:2612.26252 &rarr;</a>
+              </div>
+            </div>
+          </article>
 
-      <div class="pub">
-        <div class="pub-thumb">
-          <img src="assets/publications/patent.jpg" alt="Eyeglasses Try-On Patent" width="140" height="90"/>
-        </div>
-        <div class="pub-info">
-          <p>
-            <strong>A kind of Eyeglasses Try-On System</strong>
-          </p>
-          <p class="pub-authors"><span class="coauthor">Bin Hu</span>, <span class="coauthor">Minqiang Yang</span>, <strong>Kai Ye</strong>, <span class="coauthor">Yiqi Huang</span>, <span class="coauthor">Yinru Ye</span>, <span class="coauthor">Haoqiu Yan</span></p>
-          <p class="pub-venue">National Invention Patent CN112418138B.</p>
-        </div>
-      </div>
-
-      <div class="pub">
-        <div class="pub-thumb">
-          <img src="assets/publications/SoftwareCopyright.png" alt="Software Copyright" width="140" height="90"/>
-        </div>
-        <div class="pub-info">
-          <p>
-            <strong>Lottery system for the right to use underground parking spaces</strong>
-          </p>
-          <p class="pub-authors"><strong>Kai Ye</strong></p>
-          <p class="pub-venue">Software Copyright.</p>
-        </div>
-      </div>
-
-    </section>
-
-    <section id="work" class="section-block">
-      <h2>Work Experience</h2>
-      <div class="entries">
-        <div class="entry">
-          <div class="entry-header">
-            <div class="entry-institution">YITU Technology, Shanghai</div>
-            <div class="entry-dates">Jul. 2022 – Jun. 2023</div>
-          </div>
-          <div class="entry-role">Algorithm Engineer — Autonomous Driving</div>
-          <ul class="entry-bullets">
-            <li>Trajectory Prediction: Developed network architecture optimization and loss function design approaches; achieved 10% improvement over baseline and resolved 44.05% real-world road-test issues</li>
-            <li>Mapless Driving: Data engineering for road-network structure prediction; studied data diversity/density impacts</li>
-          </ul>
+          <article class="showcase-slide" data-slide-index="4">
+            <div class="slide-visual slide-visual--video slide-visual--dark">
+              <video class="slide-video" loop muted playsinline preload="metadata" poster="assets/featured/mysky-poster.jpg">
+                <source src="assets/featured/mysky.mp4" type="video/mp4" />
+              </video>
+            </div>
+            <div class="slide-body">
+              <div class="card-kicker">
+                <span class="lang-en">05 &middot; 9B Full-Duplex Agent &middot; 400+ Xiaohongshu Likes/Saves</span>
+                <span class="lang-zh">05 &middot; 9B 全双工智能体 &middot; 小红书 400+ 点赞收藏</span>
+              </div>
+              <h3>MySky</h3>
+              <p>
+                <span class="lang-en">Open-source 9B local full-duplex real-time voice desktop agent supporting act-while-speaking barge-in and native single-GPU vLLM serving.</span>
+                <span class="lang-zh">开源 9B 本地端到端全双工实时语音桌面智能体，支持“边说边做”流式抢话打断与单卡标准 vLLM 原生部署。</span>
+              </p>
+              <div class="card-links">
+                <a href="https://github.com/MINT-SJTU/MySky" target="_blank" rel="noopener">GitHub &rarr;</a>
+                <a href="https://mint-sjtu.github.io/MySky/" target="_blank" rel="noopener"><span class="lang-en">Project Page</span><span class="lang-zh">项目主页</span> &rarr;</a>
+                <a href="https://huggingface.co/collections/syding9/mysky-6b2a9ead38ca2fa26bff670f" target="_blank" rel="noopener">Hugging Face &rarr;</a>
+              </div>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <section id="projects" class="section-block">
-      <h2>Projects Experience</h2>
-      <div class="pub">
-        <div class="pub-thumb">
-          <img src="assets/projects/GraspingSystem.jpg" alt="Dexterous Grasping System" width="140" height="90"/>
-        </div>
-        <div class="pub-info">
-          <div class="entry-header">
-            <div class="entry-institution"><strong>Voice-Controlled Dexterous Grasping System</strong></div>
-            <div class="entry-dates">Sep. 2024 – Dec. 2024</div>
+    <!-- Experience & Education -->
+    <section id="experience" class="section section--tinted">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow">
+            <span class="lang-en">Background</span>
+            <span class="lang-zh">履历与教育</span>
           </div>
-          <p>Featured on CCTV during the 2024 China International Hi-Tech Fair</p>
+          <h2>
+            <span class="lang-en">Experience &amp; Education</span>
+            <span class="lang-zh">科研、工作与教育背景</span>
+          </h2>
+        </div>
+
+        <div class="editorial-list">
+          <div class="editorial-row">
+            <div class="row-date">2026.01 &ndash; <span class="lang-en">Present</span><span class="lang-zh">至今</span></div>
+            <div class="row-body">
+              <h3>
+                <span class="lang-en">School of AI, Shanghai Jiao Tong University &middot; MINT Lab</span>
+                <span class="lang-zh">上海交通大学人工智能学院 &middot; MINT Lab</span>
+              </h3>
+              <div class="row-role">
+                <span class="lang-en">Research Assistant (RA) &middot; Advisor: Prof. Bo Zhao</span>
+                <span class="lang-zh">科研助理（RA） &middot; 导师：赵波教授</span>
+              </div>
+              <p>
+                <span class="lang-en">Evo-RL (First Author, 882 Stars), RW-RL-Dataset (780K+ HF downloads), RoboClaw (570 Stars), and multi-embodiment real-robot RL deployment (Patent CN122851643A).</span>
+                <span class="lang-zh">主导 Evo-RL（一作，882 Stars）、联合发布 RW-RL-Dataset（780,000+ 下载）、RoboClaw（570 Stars）及多本体真机强化学习闭环落地（第一发明人专利 CN122851643A）。</span>
+              </p>
+            </div>
+          </div>
+
+          <div class="editorial-row">
+            <div class="row-date">2026.11 &ndash; <span class="lang-en">Present</span><span class="lang-zh">至今</span></div>
+            <div class="row-body">
+              <h3>
+                <span class="lang-en">Boden AI (Shanghai Evomind Technology Co., Ltd.)</span>
+                <span class="lang-zh">博登智能（Boden AI / 上海物智进化科技有限公司）</span>
+              </h3>
+              <div class="row-role">
+                <span class="lang-en">Research Assistant (RA) &middot; Shanghai</span>
+                <span class="lang-zh">科研助理（RA） &middot; 上海</span>
+              </div>
+              <p>
+                <span class="lang-en">RoboRookie hidden-state physical search benchmark (First Author, arXiv:2612.26252) and MySky 9B local full-duplex real-time voice desktop agent (400+ Xiaohongshu likes &amp; saves).</span>
+                <span class="lang-zh">负责 RoboRookie 隐匿状态物理搜寻具身操作基准（一作，arXiv:2612.26252）及 MySky 9B 本地端到端全双工桌面智能体（小红书 400+ 点赞收藏）。</span>
+              </p>
+            </div>
+          </div>
+
+          <div class="editorial-row">
+            <div class="row-date">2024.01 &ndash; 2026.01</div>
+            <div class="row-body">
+              <h3>
+                <span class="lang-en">The Chinese University of Hong Kong, Shenzhen</span>
+                <span class="lang-zh">香港中文大学（深圳）</span>
+              </h3>
+              <div class="row-role">
+                <span class="lang-en">M.Phil., Computer &amp; Information Engineering &middot; Advisor: Prof. Rui Huang</span>
+                <span class="lang-zh">计算机与信息工程 &middot; 哲学硕士（M.Phil） &middot; 导师：黄锐教授</span>
+              </div>
+              <p>
+                <span class="lang-en">Research Assistant at Shenzhen Institute of Artificial Intelligence and Robotics (AIRS). Research Focus: Dexterous Manipulation.</span>
+                <span class="lang-zh">深圳市人工智能与机器人研究院（AIRS）研究助理，研究方向：灵巧手操作。</span>
+              </p>
+            </div>
+          </div>
+
+          <div class="editorial-row">
+            <div class="row-date">2022.07 &ndash; 2023.06</div>
+            <div class="row-body">
+              <h3>
+                <span class="lang-en">YITU Technology</span>
+                <span class="lang-zh">依图科技（YITU Technology）</span>
+              </h3>
+              <div class="row-role">
+                <span class="lang-en">Algorithm Engineer (Full-Time), Autonomous Driving &middot; Shanghai</span>
+                <span class="lang-zh">自动驾驶算法工程师（全职） &middot; 上海</span>
+              </div>
+              <p>
+                <span class="lang-en">Trajectory prediction modeling (data augmentation, architecture optimization, loss design) and mapless driving road-network data pipelines.</span>
+                <span class="lang-zh">负责自动驾驶运动预测模型算法研发，以及无图自动驾驶路网结构预测的数据工程与实验体系建设。</span>
+              </p>
+            </div>
+          </div>
+
+          <div class="editorial-row">
+            <div class="row-date">2018.09 &ndash; 2022.07</div>
+            <div class="row-body">
+              <h3>
+                <span class="lang-en">Lanzhou University</span>
+                <span class="lang-zh">兰州大学</span>
+              </h3>
+              <div class="row-role">
+                <span class="lang-en">B.S., Computer Science &amp; Technology &middot; Advisor: Prof. Minqiang Yang</span>
+                <span class="lang-zh">计算机科学与技术 &middot; 理学学士 &middot; 导师：杨民强教授</span>
+              </div>
+              <p>
+                <span class="lang-en">Research Assistant at UAIS Lab. Research Focus: Image Generation.</span>
+                <span class="lang-zh">UAIS 实验室研究助理，研究方向：图像生成。</span>
+              </p>
+            </div>
+          </div>
         </div>
       </div>
+    </section>
 
-      <div class="pub">
-        <div class="pub-thumb">
-          <img src="assets/projects/ClassPlatform.jpg" alt="Online Class Platform" width="140" height="90"/>
-        </div>
-        <div class="pub-info">
-          <div class="entry-header">
-            <div class="entry-institution"><strong>Online Class Auto-Directing System</strong></div>
-            <div class="entry-dates">Jul. 2024 – Aug. 2024</div>
+    <!-- Media Coverage & Invited Talks -->
+    <section id="media" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow">
+            <span class="lang-en">Press &amp; Talks</span>
+            <span class="lang-zh">公开报道与分享</span>
           </div>
-          <p>Automatic camera switching for online classes through behavior analysis of professors and students.</p>
-          <p><a href="https://gitee.com/elvinyk/class_platform" target="_blank" rel="noopener">https://gitee.com/elvinyk/class_platform</a></p>
+          <h2>
+            <span class="lang-en">Media Coverage &amp; Invited Talks</span>
+            <span class="lang-zh">媒体报道与特邀分享</span>
+          </h2>
+        </div>
+
+        <div class="media-grid">
+          <figure class="media-card">
+            <a href="assets/media/cctv2_202605.jpg" target="_blank" rel="noopener" class="media-frame">
+              <img src="assets/media/cctv2_202605.jpg" alt="CCTV-2 Economic Information Broadcast Interview, May 2026" />
+            </a>
+            <figcaption>
+              <div class="card-kicker">2026.05 &middot; CCTV-2</div>
+              <h4>
+                <span class="lang-en">CCTV-2 Economic Information Broadcast</span>
+                <span class="lang-zh">CCTV-2 财经《经济信息联播 &middot; 机器人产业观察》</span>
+              </h4>
+              <p>
+                <span class="lang-en">Interviewed on national television on embodied AI algorithms and robotics industry progress.</span>
+                <span class="lang-zh">接受央视财经专访，分享具身智能算法研发与机器人产业进展。</span>
+              </p>
+            </figcaption>
+          </figure>
+
+          <figure class="media-card">
+            <a href="assets/media/brtv_202603.jpg" target="_blank" rel="noopener" class="media-frame">
+              <img src="assets/media/brtv_202603.jpg" alt="BRTV Good Morning Beijing Interview, March 2026" />
+            </a>
+            <figcaption>
+              <div class="card-kicker">2026.03 &middot; BRTV</div>
+              <h4>
+                <span class="lang-en">BRTV Good Morning Beijing</span>
+                <span class="lang-zh">BRTV 北京卫视《北京您早》</span>
+              </h4>
+              <p>
+                <span class="lang-en">Interviewed on the shift of embodied AI agents toward physical-world execution.</span>
+                <span class="lang-zh">受邀接受专题采访，解读具身智能体向物理世界执行演进的趋势。</span>
+              </p>
+            </figcaption>
+          </figure>
+
+          <figure class="media-card">
+            <a href="assets/media/baai_202603.jpg" target="_blank" rel="noopener" class="media-frame">
+              <img src="assets/media/baai_202603.jpg" alt="BAAI Xiakexing OpenClaw Summit Invited Talk, March 2026" />
+            </a>
+            <figcaption>
+              <div class="card-kicker">2026.03 &middot; BAAI</div>
+              <h4>
+                <span class="lang-en">BAAI &ldquo;Xiakexing&rdquo; OpenClaw Summit &mdash; Invited Speaker</span>
+                <span class="lang-zh">北京智源人工智能研究院（BAAI）「智源虾客行」</span>
+              </h4>
+              <p>
+                <span class="lang-en">Invited speaker sharing embodied AI agent and RoboClaw deployment practices; covered by Sina and Tencent News.</span>
+                <span class="lang-zh">受邀担任特邀讲者，分享具身智能体与 OpenClaw / RoboClaw 落地实战，获新浪、腾讯网等媒体报道。</span>
+              </p>
+            </figcaption>
+          </figure>
+
+          <figure class="media-card">
+            <a href="assets/projects/GraspingSystem.jpg" target="_blank" rel="noopener" class="media-frame">
+              <img src="assets/projects/GraspingSystem.jpg" alt="CCTV News Live Broadcast at China Hi-Tech Fair, Nov 2024" />
+            </a>
+            <figcaption>
+              <div class="card-kicker">2024.11 &middot; CCTV News</div>
+              <h4>
+                <span class="lang-en">CCTV News Live &middot; China Hi-Tech Fair</span>
+                <span class="lang-zh">CCTV 央视新闻直播 &middot; 高交会</span>
+              </h4>
+              <p>
+                <span class="lang-en">Featured live demonstrating the voice-driven dexterous grasping system.</span>
+                <span class="lang-zh">携语音指令式灵巧手操作系统现场真机演示并获央视新闻直播专访。</span>
+              </p>
+            </figcaption>
+          </figure>
         </div>
       </div>
+    </section>
 
-      <div class="pub">
-        <div class="pub-thumb">
-          <img src="assets/projects/Competition.png" alt="CVPR 2024 Competition" width="140" height="90"/>
-        </div>
-        <div class="pub-info">
-          <div class="entry-header">
-            <div class="entry-institution"><strong>CVPR 2024 Autonomous Driving Competition</strong></div>
-            <div class="entry-dates">Mar. 2024 – Jun. 2024</div>
+    <!-- Publications -->
+    <section id="publications" class="section section--tinted">
+      <div class="container">
+        <div class="section-header section-header--row">
+          <div>
+            <div class="eyebrow">
+              <span class="lang-en">Google Scholar &middot; 49 Citations &middot; h-index 4</span>
+              <span class="lang-zh">Google Scholar &middot; 引用 49 &middot; h-index 4</span>
+            </div>
+            <h2>
+              <span class="lang-en">Publications &amp; Preprints</span>
+              <span class="lang-zh">论文与学术成果</span>
+            </h2>
           </div>
-          <p>Participated on behalf of the laboratory and achieved 5th place out of 64 teams in the Multi-View 3D Visual Grounding track.</p>
-          <p><a href="https://opendrivelab.com/challenge2024" target="_blank" rel="noopener">https://opendrivelab.com/challenge2024</a></p>
+          <div class="filter-pills" role="group" aria-label="Filter publications">
+            <button type="button" class="pill active" data-filter="all">
+              <span class="lang-en">All (15)</span><span class="lang-zh">全部 (15)</span>
+            </button>
+            <button type="button" class="pill" data-filter="first">
+              <span class="lang-en">First-Author (5)</span><span class="lang-zh">一作 / 共一 (5)</span>
+            </button>
+            <button type="button" class="pill" data-filter="venue">
+              <span class="lang-en">Accepted Venues (7)</span><span class="lang-zh">已录用期刊/顶会 (7)</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="pub-list" id="pub-list">
+          <article class="pub-row" data-tags="first embodied">
+            <div class="pub-venue-col"><span class="venue-badge">arXiv 2026</span></div>
+            <div class="pub-main">
+              <h3>RoboRookie: Benchmarking Embodied Manipulation in Realistic Hidden-State Search Tasks</h3>
+              <div class="pub-authors"><strong>Kai Ye</strong>, Songyang Ding, Hongru Zhang, Zewei Ye, Chengyang Dong, Kai Wang, Yanzhi Hua, Songyuan Wu, Jihai Xu, Jie Zhao, Bo Zhao.</div>
+              <div class="pub-links">
+                <a href="https://arxiv.org/abs/2612.26252" target="_blank" rel="noopener">arXiv:2612.26252</a>
+                <a href="https://github.com/Elvin-yk/RoboRookie" target="_blank" rel="noopener">Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="pub-row" data-tags="first embodied">
+            <div class="pub-venue-col"><span class="venue-badge">arXiv 2026</span></div>
+            <div class="pub-main">
+              <h3>Evo-RL: Iterative Robot Reinforcement Learning from Selective Experience</h3>
+              <div class="pub-authors"><strong>Kai Ye</strong>, Yifan Jin&dagger;, Qianhang Luo&dagger;, Hongru Zhang&dagger;, Jiedong Zhang, Shuyuan Hu, Song-Yuan Wu, Jihai Xu, Jie Zhao, Bo Zhao.</div>
+              <div class="pub-links">
+                <a href="https://arxiv.org/abs/2610.13345" target="_blank" rel="noopener">arXiv:2610.13345</a>
+                <a href="https://github.com/MINT-SJTU/Evo-RL" target="_blank" rel="noopener">Code (882 Stars)</a>
+                <a href="https://huggingface.co/datasets/MINT-SJTU/RW-RL-Dataset" target="_blank" rel="noopener">RW-RL-Dataset</a>
+                <details class="bib-toggle"><summary>BibTeX</summary><pre class="bib-code">@article{ye2026evorl,
+  title={Evo-RL: Iterative Robot Reinforcement Learning from Selective Experience},
+  author={Ye, Kai and Jin, Yifan and Luo, Qianhang and Zhang, Hongru and Zhang, Jiedong and Hu, Shuyuan and Wu, Song-Yuan and Xu, Jihai and Zhao, Jie and Zhao, Bo},
+  journal={arXiv preprint arXiv:2610.13345},
+  year={2026}
+}</pre></details>
+              </div>
+            </div>
+          </article>
+
+          <article class="pub-row" data-tags="first embodied">
+            <div class="pub-venue-col"><span class="venue-badge">arXiv 2025</span></div>
+            <div class="pub-main">
+              <h3>Gen2Real: Towards Demo-Free Dexterous Manipulation by Harnessing Generated Video</h3>
+              <div class="pub-authors"><strong>Kai Ye*</strong>, Yuhang Wu*, Shuyuan Hu, Junliang Li, Yongquan Chen, Rui Huang.</div>
+              <div class="pub-links">
+                <a href="https://arxiv.org/abs/2509.14178" target="_blank" rel="noopener">arXiv:2509.14178</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="pub-row" data-tags="first embodied">
+            <div class="pub-venue-col"><span class="venue-badge">arXiv 2024</span></div>
+            <div class="pub-main">
+              <h3>Grasp What You Want: Embodied Dexterous Grasping System Driven by Your Voice</h3>
+              <div class="pub-authors"><strong>Kai Ye*</strong>, Junliang Li*, Haolan Kang, Mingxuan Liang, Yuhang Wu, Zhenhua Liu, Huiping Zhuang, Rui Huang, Yongquan Chen.</div>
+              <div class="pub-links">
+                <a href="https://arxiv.org/abs/2412.10694" target="_blank" rel="noopener">arXiv:2412.10694</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="pub-row" data-tags="first">
+            <div class="pub-venue-col"><span class="venue-badge">arXiv 2021</span></div>
+            <div class="pub-main">
+              <h3>Independent Encoder for Deep Hierarchical Unsupervised Image-to-Image Translation</h3>
+              <div class="pub-authors"><strong>Kai Ye</strong>, Yinru Ye, Minqiang Yang, Bin Hu.</div>
+              <div class="pub-links">
+                <a href="https://arxiv.org/abs/2107.02494" target="_blank" rel="noopener">arXiv:2107.02494</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="pub-row" data-tags="venue embodied">
+            <div class="pub-venue-col"><span class="venue-badge venue-badge--dark">ICLR 2027</span></div>
+            <div class="pub-main">
+              <h3>Learn the Task, Not the Schedule: Reducing Spurious Cross-Arm Coupling in Bimanual Imitation Learning (CTR)</h3>
+              <div class="pub-authors">Shuyuan Hu, Deng-Ke Wu, Yifan Jin, Qianhang Luo, Mingchen Ju, <strong>Kai Ye</strong>, Bo Zhao.</div>
+              <div class="pub-links">
+                <a href="https://arxiv.org/abs/2610.26507" target="_blank" rel="noopener">arXiv:2610.26507</a>
+                <a href="https://github.com/MINT-SJTU/CTR" target="_blank" rel="noopener">Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="pub-row" data-tags="venue embodied">
+            <div class="pub-venue-col"><span class="venue-badge venue-badge--dark">NeurIPS 2026</span></div>
+            <div class="pub-main">
+              <h3>Evo-Depth: A Lightweight Depth-Enhanced Vision-Language-Action Model</h3>
+              <div class="pub-authors">Tao Lin, Yuxin Du, Jiting Liu, Nuobei Zhu, Yunhe Li, Yuqian Fu, Yinxinyu Chen, Hongyi Cai, Zewei Ye, Bing Cheng, <strong>Kai Ye</strong>, Yiran Mao, Yilei Zhong, MingKang Dong, Junchi Yan, Gen Li, Bo Zhao.</div>
+              <div class="pub-links">
+                <a href="https://arxiv.org/abs/2605.14950" target="_blank" rel="noopener">arXiv:2605.14950</a>
+                <a href="https://github.com/MINT-SJTU/Evo-Depth" target="_blank" rel="noopener">Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="pub-row" data-tags="venue embodied">
+            <div class="pub-venue-col"><span class="venue-badge venue-badge--dark">IROS 2026</span></div>
+            <div class="pub-main">
+              <h3>LLM-Grounded Dynamic Task Planning with Hierarchical Temporal Logic for Human-Aware Multi-Robot Handover</h3>
+              <div class="pub-authors">Shuyuan Hu*, Tao Lin*, <strong>Kai Ye</strong>, Tianwei Zhang.</div>
+              <div class="pub-links">
+                <a href="https://arxiv.org/abs/2602.09472" target="_blank" rel="noopener">arXiv:2602.09472</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="pub-row" data-tags="embodied">
+            <div class="pub-venue-col"><span class="venue-badge">arXiv 2026</span></div>
+            <div class="pub-main">
+              <h3>Dune: A Zeroth-Order Optimizer with Time-Conditioned Historical Error Regression for VLA Test-Time Adaptation</h3>
+              <div class="pub-authors">Chengyang Dong, Ze Chen, <strong>Kai Ye</strong>, Chutian Wang, Heng Xu, Wei Mo, Maomao Li, Jiayan Xu, Jiayuan Wu, Yihao Xiao, Linhua Ye, Zhonghua Peng, Ruize Han, Jialong Sun.</div>
+              <div class="pub-links">
+                <a href="https://arxiv.org/abs/2611.25400" target="_blank" rel="noopener">arXiv:2611.25400</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="pub-row" data-tags="embodied">
+            <div class="pub-venue-col"><span class="venue-badge">arXiv 2026</span></div>
+            <div class="pub-main">
+              <h3>RoboScope Kit: Unified Interfaces for Fast and Scalable Embodied-AI Evaluation</h3>
+              <div class="pub-authors">Deng-Ke Wu, Yifan Jin, Yida Yang, Lei Qian, Zhaoye Zhou, Hongru Zhang, <strong>Kai Ye</strong>, Shuyuan Hu, Yiran Mao, Zewei Ye, Bo Zhao.</div>
+              <div class="pub-links">
+                <a href="https://arxiv.org/abs/2611.03850" target="_blank" rel="noopener">arXiv:2611.03850</a>
+                <a href="https://github.com/MINT-SJTU/RoboScope-Kit" target="_blank" rel="noopener">Code (123 Stars)</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="pub-row" data-tags="">
+            <div class="pub-venue-col"><span class="venue-badge">Preprint</span></div>
+            <div class="pub-main">
+              <h3>FU-Dual: Federated Unlearning via Dual Distillation</h3>
+              <div class="pub-authors">Chengyang Dong*, Hokit Fung*, <strong>Kai Ye*</strong>, Xinyang Liu, Rui Huang, Adela S.M. Lau, Guosheng Yin, Bo Liu.</div>
+            </div>
+          </article>
+
+          <article class="pub-row" data-tags="venue">
+            <div class="pub-venue-col"><span class="venue-badge venue-badge--dark">MONET 2023</span></div>
+            <div class="pub-main">
+              <h3>Retinal Vessel Segmentation in Medical Diagnosis using Multi-scale Attention Generative Adversarial Networks</h3>
+              <div class="pub-authors">Minqiang Yang, Yinru Ye, <strong>Kai Ye</strong>, Wei Zhou, Xiping Hu, Bin Hu. <em>Mobile Networks and Applications</em>, 28(4): 1391&ndash;1401.</div>
+            </div>
+          </article>
+
+          <article class="pub-row" data-tags="venue">
+            <div class="pub-venue-col"><span class="venue-badge venue-badge--dark">MobiHealth 2021</span></div>
+            <div class="pub-main">
+              <h3>Retinal Vessel Segmentation Using Multi-scale Generative Adversarial Network with Class Activation Mapping</h3>
+              <div class="pub-authors">Minqiang Yang, Yinru Ye, <strong>Kai Ye</strong>, Xiping Hu, Bin Hu.</div>
+            </div>
+          </article>
+
+          <article class="pub-row" data-tags="venue">
+            <div class="pub-venue-col"><span class="venue-badge venue-badge--dark">IEEE CIS 2021</span></div>
+            <div class="pub-main">
+              <h3>CAGU-Net: Category Attention Guidance U-Net for Retinal Blood Vessel Segmentation</h3>
+              <div class="pub-authors">Kexin Sun, Yuelan Xin, Yunliang Qi, Meng Lou, <strong>Kai Ye</strong>, Yinru Ye.</div>
+            </div>
+          </article>
+
+          <article class="pub-row" data-tags="venue">
+            <div class="pub-venue-col"><span class="venue-badge venue-badge--dark">CJMP 2022</span></div>
+            <div class="pub-main">
+              <h3>Application of Artificial Intelligence in New Diagnostic and Therapeutic Pattern of Pancreatic Diseases and Its Advances</h3>
+              <div class="pub-authors">Xinlong Chen, <strong>Kai Ye</strong>, WenCe Zhou. <em>Chinese Journal of Medical Physics</em>.</div>
+            </div>
+          </article>
         </div>
       </div>
+    </section>
 
-      <div class="pub">
-        <div class="pub-thumb">
-          <img src="assets/projects/Eyetracker.jpg" alt="Eye tracker system" width="140" height="90"/>
-        </div>
-        <div class="pub-info">
-          <div class="entry-header">
-            <div class="entry-institution"><strong>Eye tracker host system</strong></div>
-            <div class="entry-dates">Dec. 2020 – Sep. 2021</div>
+    <!-- Patents -->
+    <section id="patents" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow">
+            <span class="lang-en">Intellectual Property</span>
+            <span class="lang-zh">国家发明专利</span>
           </div>
-          <p>Desktop system for synchronized eye-movement and facial-expression acquisition</p>
+          <h2>
+            <span class="lang-en">Patents</span>
+            <span class="lang-zh">发明专利</span>
+          </h2>
         </div>
-      </div>
 
-      <div class="pub">
-        <div class="pub-thumb">
-          <img src="assets/projects/Modma.png" alt="MODMA Dataset" width="140" height="90"/>
-        </div>
-        <div class="pub-info">
-          <div class="entry-header">
-            <div class="entry-institution"><strong>MODMA dataset website</strong></div>
-            <div class="entry-dates">Nov. 2019 – Feb. 2020</div>
+        <div class="editorial-list">
+          <div class="editorial-row">
+            <div class="row-date">CN122851643A</div>
+            <div class="row-body">
+              <h3>
+                <span class="lang-en">Real-World Robot Reinforcement Learning Method Based on Teleoperation Demonstrations and Intervention Feedback</span>
+                <span class="lang-zh">基于遥操作示教与干预反馈的真实机器人强化学习方法</span>
+              </h3>
+              <p>
+                <span class="lang-en"><strong>Kai Ye (First Inventor)</strong>, Bo Zhao &middot; Published Oct. 2026 &middot; Shanghai Evomind Technology Co., Ltd.</span>
+                <span class="lang-zh"><strong>叶凯（第一发明人）</strong>，赵波 &middot; 2026.10 公开 &middot; 上海物智进化科技有限公司</span>
+              </p>
+            </div>
           </div>
-          <p>Website for a multimodal emotion dataset.</p>
-          <p><a href="http://modma.lzu.edu.cn/" target="_blank" rel="noopener">http://modma.lzu.edu.cn/</a></p>
+
+          <div class="editorial-row">
+            <div class="row-date">CN112418138B</div>
+            <div class="row-body">
+              <h3>
+                <span class="lang-en">An Eyeglasses Try-On System</span>
+                <span class="lang-zh">一种眼镜试戴系统</span>
+              </h3>
+              <p>
+                <span class="lang-en">Bin Hu, Minqiang Yang, <strong>Kai Ye</strong>, Yiqi Huang, Yinru Ye, Haoqiu Yan &middot; National Invention Patent (Granted).</span>
+                <span class="lang-zh">胡斌，杨民强，<strong>叶凯</strong>，黄奕齐，叶荫如，严浩秋 &middot; 国家发明专利（已授权）。</span>
+              </p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container">
-      <p>© 2025 Kai Ye</p>
+    <div class="container footer-inner">
+      <div>&copy; 2026 Kai Ye &middot; <a href="mailto:kaiye1@link.cuhk.edu.cn">kaiye1@link.cuhk.edu.cn</a></div>
+      <div class="footer-links">
+        <a href="https://github.com/Elvin-yk" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://huggingface.co/datasets/MINT-SJTU/RW-RL-Dataset" target="_blank" rel="noopener">Hugging Face</a>
+        <a href="https://scholar.google.com/citations?user=g90pENYAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+        <a href="llms.txt">llms.txt</a>
+      </div>
     </div>
   </footer>
+
+  <script>
+    (function () {
+      var html = document.documentElement;
+      var btn = document.getElementById('lang-toggle');
+
+      function applyLang(lang) {
+        html.setAttribute('data-lang', lang);
+        html.setAttribute('lang', lang === 'zh' ? 'zh-CN' : 'en');
+        try { localStorage.setItem('kaiye_lang', lang); } catch (e) {}
+      }
+
+      var params = new URLSearchParams(window.location.search);
+      var urlLang = params.get('lang');
+      var saved = null;
+      try { saved = localStorage.getItem('kaiye_lang'); } catch (e) {}
+      var initLang = (urlLang === 'en' || urlLang === 'zh') ? urlLang : (saved || 'en');
+      applyLang(initLang);
+
+      if (btn) {
+        btn.addEventListener('click', function () {
+          var next = html.getAttribute('data-lang') === 'zh' ? 'en' : 'zh';
+          applyLang(next);
+        });
+      }
+
+      // Featured Work Center-Focused Peeking Carousel
+      (function initShowcase() {
+        var viewport = document.getElementById('showcase-viewport');
+        var track = document.getElementById('showcase-track');
+        var prevBtn = document.getElementById('showcase-prev');
+        var nextBtn = document.getElementById('showcase-next');
+        var counterEl = document.getElementById('showcase-counter');
+        var segs = Array.prototype.slice.call(document.querySelectorAll('#showcase-progress .progress-seg'));
+        if (!viewport || !track) return;
+
+        var originals = Array.prototype.slice.call(track.querySelectorAll('.showcase-slide'));
+        var count = originals.length;
+        if (count < 2) return;
+
+        var CLONES = 2;
+        for (var i = count - CLONES; i < count; i++) {
+          var headClone = originals[i].cloneNode(true);
+          headClone.setAttribute('aria-hidden', 'true');
+          headClone.classList.add('is-clone');
+          track.insertBefore(headClone, originals[0]);
+        }
+        for (var j = 0; j < CLONES; j++) {
+          var tailClone = originals[j].cloneNode(true);
+          tailClone.setAttribute('aria-hidden', 'true');
+          tailClone.classList.add('is-clone');
+          track.appendChild(tailClone);
+        }
+
+        var slides = Array.prototype.slice.call(track.querySelectorAll('.showcase-slide'));
+        var urlSlide = parseInt(params.get('slide'), 10);
+        var initIdx = (!isNaN(urlSlide) && urlSlide >= 0 && urlSlide < count) ? urlSlide : 0;
+        var pos = CLONES + initIdx;
+        var wrapTimer = null;
+        var inView = true;
+
+        if ('IntersectionObserver' in window) {
+          var obs = new IntersectionObserver(function (entries) {
+            inView = entries[0].isIntersecting;
+            slides.forEach(function (slide, sIdx) {
+              var vid = slide.querySelector('video');
+              if (!vid) return;
+              if (inView && sIdx === pos) {
+                var p = vid.play();
+                if (p && p.catch) p.catch(function () {});
+              } else {
+                vid.pause();
+              }
+            });
+          }, { threshold: 0.15 });
+          obs.observe(viewport);
+        }
+
+        function logicalIndex(p) {
+          return (((p - CLONES) % count) + count) % count;
+        }
+
+        function getGeometry() {
+          var vpW = viewport.clientWidth;
+          var slideW = slides[0].offsetWidth;
+          var style = window.getComputedStyle(track);
+          var gap = parseFloat(style.columnGap || style.gap) || 24;
+          return { vpW: vpW, slideW: slideW, step: slideW + gap };
+        }
+
+        function updateVisuals(instant, dragDx) {
+          var g = getGeometry();
+          var centerOffset = (g.vpW - g.slideW) / 2;
+          var x = centerOffset - pos * g.step + (dragDx || 0);
+
+          if (instant) {
+            track.classList.add('is-instant');
+          } else {
+            track.classList.remove('is-instant');
+          }
+          track.style.transform = 'translate3d(' + x + 'px, 0, 0)';
+
+          var idx = logicalIndex(pos);
+          slides.forEach(function (slide, sIdx) {
+            var isAct = sIdx === pos;
+            var isNear = Math.abs(sIdx - pos) === 1;
+            slide.classList.toggle('is-active', isAct);
+            slide.classList.toggle('is-adjacent', isNear);
+            var vid = slide.querySelector('video');
+            if (vid) {
+              if (isAct && inView) {
+                var p = vid.play();
+                if (p && p.catch) p.catch(function () {});
+              } else {
+                vid.pause();
+              }
+            }
+          });
+
+          if (counterEl) {
+            counterEl.textContent = String(idx + 1).padStart(2, '0') + ' / ' + String(count).padStart(2, '0');
+          }
+          segs.forEach(function (seg, sIdx) {
+            var active = sIdx === idx;
+            seg.classList.toggle('is-active', active);
+            seg.classList.toggle('is-passed', sIdx < idx);
+            seg.setAttribute('aria-selected', active ? 'true' : 'false');
+          });
+
+          if (instant) {
+            void track.offsetWidth;
+            track.classList.remove('is-instant');
+          }
+        }
+
+        function settleWrap() {
+          if (wrapTimer) { clearTimeout(wrapTimer); wrapTimer = null; }
+          if (pos < CLONES) {
+            pos += count;
+            updateVisuals(true, 0);
+          } else if (pos >= CLONES + count) {
+            pos -= count;
+            updateVisuals(true, 0);
+          }
+        }
+
+        function goToPos(nextPos) {
+          if (wrapTimer) { clearTimeout(wrapTimer); wrapTimer = null; }
+          if (pos < CLONES || pos >= CLONES + count) {
+            settleWrap();
+          }
+          pos = Math.max(1, Math.min(slides.length - 2, nextPos));
+          updateVisuals(false, 0);
+          if (pos < CLONES || pos >= CLONES + count) {
+            wrapTimer = setTimeout(settleWrap, 520);
+          }
+        }
+
+        function goToLogical(targetIdx) {
+          var cur = logicalIndex(pos);
+          var diff = targetIdx - cur;
+          if (diff === 0) return;
+          if (diff > count / 2) diff -= count;
+          if (diff < -count / 2) diff += count;
+          goToPos(pos + diff);
+        }
+
+        track.addEventListener('transitionend', function (e) {
+          if (e.target === track && e.propertyName === 'transform') {
+            settleWrap();
+          }
+        });
+
+        if (prevBtn) prevBtn.addEventListener('click', function () { goToPos(pos - 1); });
+        if (nextBtn) nextBtn.addEventListener('click', function () { goToPos(pos + 1); });
+
+        segs.forEach(function (seg) {
+          seg.addEventListener('click', function () {
+            goToLogical(parseInt(seg.getAttribute('data-index'), 10));
+          });
+        });
+
+        // Clicking a peeking adjacent card slides it to center
+        var didDrag = false;
+        slides.forEach(function (slide, sIdx) {
+          slide.addEventListener('click', function (e) {
+            if (didDrag) {
+              e.preventDefault();
+              return;
+            }
+            if (sIdx !== pos) {
+              e.preventDefault();
+              goToPos(sIdx);
+            }
+          });
+        });
+
+        // Pointer drag / touch swipe
+        var dragging = false;
+        var lockedAxis = null;
+        var startX = 0;
+        var startY = 0;
+        var lastDx = 0;
+
+        viewport.addEventListener('pointerdown', function (e) {
+          if (e.pointerType === 'mouse' && e.button !== 0) return;
+          if (e.target.closest('a, button')) return;
+          dragging = true;
+          didDrag = false;
+          lockedAxis = null;
+          startX = e.clientX;
+          startY = e.clientY;
+          lastDx = 0;
+          if (pos < CLONES || pos >= CLONES + count) settleWrap();
+          viewport.setPointerCapture(e.pointerId);
+        });
+
+        viewport.addEventListener('pointermove', function (e) {
+          if (!dragging) return;
+          var dx = e.clientX - startX;
+          var dy = e.clientY - startY;
+          if (!lockedAxis) {
+            if (Math.abs(dx) < 6 && Math.abs(dy) < 6) return;
+            lockedAxis = Math.abs(dx) >= Math.abs(dy) ? 'x' : 'y';
+            if (lockedAxis === 'y') {
+              dragging = false;
+              return;
+            }
+            didDrag = true;
+            viewport.classList.add('is-dragging');
+          }
+          lastDx = dx;
+          updateVisuals(true, dx);
+        });
+
+        function endDrag() {
+          if (!dragging) return;
+          dragging = false;
+          viewport.classList.remove('is-dragging');
+          if (Math.abs(lastDx) > 55) {
+            goToPos(lastDx < 0 ? pos + 1 : pos - 1);
+          } else {
+            updateVisuals(false, 0);
+          }
+          lastDx = 0;
+          setTimeout(function () { didDrag = false; }, 60);
+        }
+
+        viewport.addEventListener('pointerup', endDrag);
+        viewport.addEventListener('pointercancel', endDrag);
+
+        // Horizontal trackpad wheel support
+        var wheelLock = false;
+        viewport.addEventListener('wheel', function (e) {
+          if (Math.abs(e.deltaX) > Math.abs(e.deltaY) && Math.abs(e.deltaX) > 22) {
+            e.preventDefault();
+            if (wheelLock) return;
+            wheelLock = true;
+            goToPos(e.deltaX > 0 ? pos + 1 : pos - 1);
+            setTimeout(function () { wheelLock = false; }, 440);
+          }
+        }, { passive: false });
+
+        // Keyboard arrow navigation
+        viewport.addEventListener('keydown', function (e) {
+          if (e.key === 'ArrowLeft') { e.preventDefault(); goToPos(pos - 1); }
+          if (e.key === 'ArrowRight') { e.preventDefault(); goToPos(pos + 1); }
+        });
+
+        window.addEventListener('resize', function () { updateVisuals(true, 0); });
+        updateVisuals(true, 0);
+      })();
+
+      // Publication filter
+      var rows = Array.prototype.slice.call(document.querySelectorAll('#pub-list .pub-row'));
+      document.querySelectorAll('.filter-pills .pill').forEach(function (pill) {
+        pill.addEventListener('click', function () {
+          document.querySelectorAll('.filter-pills .pill').forEach(function (p) { p.classList.remove('active'); });
+          pill.classList.add('active');
+          var mode = pill.getAttribute('data-filter');
+          rows.forEach(function (row) {
+            var tags = (row.getAttribute('data-tags') || '').split(/\s+/);
+            row.style.display = (mode === 'all' || tags.indexOf(mode) !== -1) ? '' : 'none';
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>
-
-

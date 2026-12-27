@@ -1,0 +1,51 @@
+# Kai Ye (叶凯)
+
+> Researcher in Embodied AI. Goal: Bringing independent robots into everyday life, to collaborate, create, and live alongside us.
+> Open-source impact: 1,450+ GitHub Stars | 810,000+ Hugging Face Downloads | Google Scholar: 49 citations, h-index 4.
+
+## Contact & Links
+- Email: kaiye1@link.cuhk.edu.cn
+- GitHub: https://github.com/Elvin-yk
+- Hugging Face: https://huggingface.co/datasets/MINT-SJTU/RW-RL-Dataset
+- Google Scholar: https://scholar.google.com/citations?user=g90pENYAAAAJ
+- Homepage: https://elvin-yk.github.io/kaiye.github.io/
+- Resume (EN): https://elvin-yk.github.io/kaiye.github.io/assets/Kye_s_Resume.pdf
+- Resume (ZH): https://elvin-yk.github.io/kaiye.github.io/assets/Kye_s_Resume_zh.pdf
+
+## Education
+- The Chinese University of Hong Kong, Shenzhen — M.Phil., Computer & Information Engineering (2024.01 – 2026.01), Advisor: Prof. Rui Huang, Research Assistant at AIRS. Focus: Dexterous Manipulation.
+- Lanzhou University — B.S., Computer Science & Technology (2018.09 – 2022.07), Advisor: Prof. Minqiang Yang, Research Assistant at UAIS Lab. Focus: Image Generation.
+
+## Research & Work Experience
+- School of AI, Shanghai Jiao Tong University (MINT Lab) — Research Assistant (2026.01 – Present), Advisor: Prof. Bo Zhao.
+  - Evo-RL (First Author | GitHub 882 Stars): Iterative real-world RL with human interventions & advantage-guided selective experience reuse (arXiv:2610.13345), +30.46% ASR over RECAP.
+  - RW-RL-Dataset (Hugging Face 780,000+ Downloads): Co-released 1,000+ hour multi-embodiment real-world RL dataset (9 domains, 30+ task templates, with RW-RL-HIL-Dataset) recording success, failure, and human-recovery trajectories.
+  - RoboClaw (GitHub 570 Stars): Open-source embodied AI assistant uniting conversational workflows and a web dashboard across calibration, teleoperation, data collection, training, and rollout.
+  - Multi-embodiment real-robot RL deployment, VR teleoperation, and simulation infrastructure (First-Inventor Patent CN122851643A).
+- Boden AI (Shanghai Evomind Technology Co., Ltd.) — Research Assistant (2026.11 – Present), Shanghai.
+  - RoboRookie (First Author | GitHub): Agent-first embodied manipulation benchmark for realistic hidden-state physical search (arXiv:2612.26252).
+  - MySky (GitHub / Project Page / Hugging Face): Open-source 9B local full-duplex real-time voice desktop agent featuring act-while-speaking barge-in and single-GPU vLLM serving (400+ likes & saves on Xiaohongshu).
+- YITU Technology — Algorithm Engineer (Full-Time), Autonomous Driving (2022.07 – 2023.06), Shanghai.
+  - Motion prediction modeling (data augmentation, architecture & loss design) and mapless driving road-network data pipelines.
+
+## Media Coverage & Invited Talks
+- CCTV-2 Finance — Economic Information Broadcast (2026.05): National TV interview on embodied AI algorithms and robotics progress.
+- BRTV Beijing Satellite TV — Good Morning Beijing (2026.03): Interview on embodied AI agents moving into physical-world execution.
+- CCTV News Live Broadcast (2024.11, China Hi-Tech Fair): Live demonstration and interview on voice-driven dexterous grasping.
+- BAAI "Xiakexing" OpenClaw Summit (2026.03): Invited speaker on embodied AI agents and RoboClaw deployment practices.
+
+## Patents
+- Kai Ye, Bo Zhao. Real-World Robot Reinforcement Learning Method Based on Teleoperation Demonstrations and Intervention Feedback. CN122851643A (First Inventor, Oct. 2026).
+- Bin Hu, Minqiang Yang, Kai Ye, Yiqi Huang, Yinru Ye, Haoqiu Yan. An Eyeglasses Try-On System. CN112418138B.
+
+## Selected Publications
+- [First Author] RoboRookie: Benchmarking Embodied Manipulation in Realistic Hidden-State Search Tasks (arXiv:2612.26252, 2026)
+- [First Author] Evo-RL: Iterative Robot Reinforcement Learning from Selective Experience (arXiv:2610.13345, 2026)
+- [Co-First Author] Gen2Real: Towards Demo-Free Dexterous Manipulation by Harnessing Generated Video (arXiv:2509.14178)
+- [Co-First Author] Grasp What You Want: Embodied Dexterous Grasping System Driven by Your Voice (arXiv:2412.10694)
+- [First Author] Independent Encoder for Deep Hierarchical Unsupervised Image-to-Image Translation (arXiv:2107.02494)
+- [ICLR 2027] Learn the Task, Not the Schedule: Reducing Spurious Cross-Arm Coupling in Bimanual Imitation Learning (CTR, arXiv:2610.26507)
+- [NeurIPS 2026 Poster] Evo-Depth: A Lightweight Depth-Enhanced Vision-Language-Action Model (arXiv:2605.14950)
+- [IROS 2026] LLM-Grounded Dynamic Task Planning with Hierarchical Temporal Logic for Human-Aware Multi-Robot Handover (arXiv:2602.09472)
+- Dune: A Zeroth-Order Optimizer with Time-Conditioned Historical Error Regression for VLA Test-Time Adaptation (arXiv:2611.25400)
+- RoboScope Kit: Unified Interfaces for Fast and Scalable Embodied-AI Evaluation (arXiv:2611.03850)
