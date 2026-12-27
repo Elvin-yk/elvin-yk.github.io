@@ -1,0 +1,161 @@
+\documentclass[a4paper,10pt]{article}
+
+\usepackage[top=0.42in,bottom=0.42in,left=0.48in,right=0.48in]{geometry}
+\usepackage{xeCJK}
+\usepackage{fontspec}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,urlcolor=accent,linkcolor=accent]{hyperref}
+\usepackage{tabularx}
+
+\setmainfont{Times New Roman}
+\setsansfont{Hiragino Sans GB}
+\setmonofont{Menlo}
+\setCJKmainfont[BoldFont={Songti SC Bold},ItalicFont={Kaiti SC}]{Songti SC}
+\setCJKsansfont{Hiragino Sans GB}
+\setCJKmonofont{Hiragino Sans GB}
+
+\definecolor{accent}{HTML}{1B365D}
+\definecolor{muted}{HTML}{4A5568}
+
+\pagestyle{empty}
+\raggedbottom
+\setlength{\parindent}{0pt}
+\setlength{\tabcolsep}{0pt}
+\linespread{1.12}
+
+\titleformat{\section}
+  {\vspace{-3pt}\sffamily\normalsize\bfseries\color{accent}}
+  {}
+  {0em}
+  {}
+  [\color{accent}\titlerule\vspace{-3pt}]
+
+\titlespacing*{\section}{0pt}{8.5pt}{4pt}
+
+\newcommand{\entryHeader}[3]{%
+  \vspace{2.5pt}
+  \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+    {\sffamily\small\bfseries #1} \ \ {\footnotesize\color{muted}#2} & {\footnotesize\bfseries #3} \\
+  \end{tabular*}\vspace{-1pt}
+}
+
+\newenvironment{resumeList}{%
+  \begin{itemize}[leftmargin=1.3em,labelsep=0.45em,itemsep=2pt,topsep=2.5pt,parsep=0pt,label={\raisebox{0.15ex}{\tiny\color{accent}$\bullet$}}]
+  \small
+}{%
+  \end{itemize}\vspace{1pt}
+}
+
+\begin{document}
+
+%---------- HEADER ----------
+\begin{center}
+  \vspace*{-8pt}
+  {\sffamily\LARGE\bfseries 叶\quad 凯 \ {\normalsize\normalfont (Kai Ye)}}\\[4pt]
+  {\footnotesize
+    电话：(+86) 185-5922-8224 \ $|$ \
+    邮箱：\href{mailto:kaiye1@link.cuhk.edu.cn}{kaiye1@link.cuhk.edu.cn} \ $|$ \
+    \href{https://github.com/Elvin-yk}{GitHub（1,450+ Stars）} \ $|$ \
+    \href{https://huggingface.co/datasets/MINT-SJTU/RW-RL-Dataset}{Hugging Face（810,000+ 下载）} \ $|$ \
+    \href{https://scholar.google.com/citations?user=g90pENYAAAAJ}{Google Scholar} \ $|$ \
+    \href{https://elvin-yk.github.io/kaiye.github.io/}{主页}
+  }
+\end{center}
+\vspace{-6pt}
+
+%---------- EDUCATION ----------
+\section{教育背景}
+
+\entryHeader{香港中文大学（深圳）}{计算机与信息工程 \ · \ 哲学硕士（M.Phil） \ · \ 导师：黄锐教授}{2024.01 -- 2026.01}
+{\small 深圳市人工智能与机器人研究院（AIRS）研究助理，研究方向：灵巧手操作。}\par\vspace{2pt}
+
+\entryHeader{兰州大学}{计算机科学与技术 \ · \ 理学学士 \ · \ 导师：杨民强教授}{2018.09 -- 2022.07}
+{\small UAIS 实验室研究助理，研究方向：图像生成。}
+
+%---------- RESEARCH & WORK EXPERIENCE ----------
+\section{科研与工作经历}
+
+\entryHeader{上海交通大学人工智能学院 \ · \ MINT Lab}{科研助理（RA） \ · \ 导师：赵波教授}{2026.01 -- 至今}
+\begin{resumeList}
+  \item \textbf{Evo-RL（一作 \ $|$ \ \href{https://github.com/MINT-SJTU/Evo-RL}{GitHub 882 Stars}）}：提出人机实时纠偏与优势引导选择性经验复用的真机迭代 RL 框架（\href{https://arxiv.org/abs/2610.13345}{arXiv:2610.13345}），高精度操作尝试成功率较 RECAP 提升 \textbf{30.46\%}。
+  \item \textbf{RW-RL-Dataset（\href{https://huggingface.co/datasets/MINT-SJTU/RW-RL-Dataset}{Hugging Face 780,000+ 次下载}）}：联合开源全球首批超 \textbf{1,000 小时}、覆盖多类机器人本体（9 大场景域、30+ 任务模板）的真机成功/失败/纠偏全流程强化学习数据集（含 \href{https://huggingface.co/datasets/BodenAI/RW-RL-HIL-Dataset}{RW-RL-HIL-Dataset}），获多家国内外具身媒体专题报道。
+  \item \textbf{RoboClaw（\href{https://github.com/MINT-SJTU/RoboClaw}{GitHub 570 Stars}）}：开源具身智能助手，以对话式智能体与 Web 控制台打通机械臂标定、遥操作、数采、训练与真机推理全链路。
+  \item \textbf{多本体真机强化学习落地}：负责 SO-101、AgileX PiPER 与 ARX X5 双臂的 VR 遥操作、真机强化学习闭环与仿真基建（第一发明人专利 \texttt{CN122851643A}）。
+\end{resumeList}
+
+\entryHeader{博登智能（Boden AI / 上海物智进化科技有限公司），上海}{科研助理（RA）}{2026.11 -- 至今}
+\begin{resumeList}
+  \item \textbf{RoboRookie（一作 \ $|$ \ \href{https://github.com/Elvin-yk/RoboRookie}{GitHub}）}：构建面向真实隐匿状态物理搜寻的 Agent-First 具身操作评测基准（\href{https://arxiv.org/abs/2612.26252}{arXiv:2612.26252}）。
+  \item \textbf{MySky（\href{https://github.com/MINT-SJTU/MySky}{GitHub} \ $|$ \ \href{https://mint-sjtu.github.io/MySky/}{项目主页} \ $|$ \ \href{https://huggingface.co/collections/syding9/mysky-6b2a9ead38ca2fa26bff670f}{Hugging Face}）}：开源 9B 本地端到端全双工实时语音桌面智能体，支持“边说边做”流式打断与单卡 vLLM 部署，小红书累计获 \textbf{400+ 点赞收藏}。
+\end{resumeList}
+
+\entryHeader{依图科技（YITU Technology），上海}{自动驾驶算法工程师（全职）}{2022.07 -- 2023.06}
+\begin{resumeList}
+  \item \textbf{自动驾驶运动预测}：负责轨迹预测模型的数据增强、网络架构优化与损失函数设计。
+  \item \textbf{无图自动驾驶}：负责路网结构预测的数据工程、管线建设及数据多样性/密度维度对比实验。
+\end{resumeList}
+
+%---------- MEDIA COVERAGE & INVITED TALKS ----------
+\section{媒体报道与特邀分享}
+\begin{resumeList}
+  \item \textbf{CCTV-2 财经频道《经济信息联播 · 机器人产业观察》（2026.05）}：接受央视财经专访，分享具身智能算法研发与机器人产业进展。
+  \item \textbf{BRTV 北京卫视《北京您早》（2026.03）}：受邀接受专题采访，解读具身智能体向物理世界执行演进的趋势。
+  \item \textbf{CCTV 央视新闻直播（2024.11，高交会）}：携语音指令式灵巧手操作系统现场真机演示并获央视新闻直播专访。
+  \item \textbf{北京智源人工智能研究院（BAAI）「智源虾客行」（2026.03 / 04）}：受邀担任特邀讲者，分享具身智能体与 OpenClaw / RoboClaw 落地实战，获新浪、腾讯网等媒体报道。
+\end{resumeList}
+
+%---------- PATENTS ----------
+\section{发明专利}
+\begin{enumerate}[label={[\arabic*]},leftmargin=1.8em,labelsep=0.45em,itemsep=2pt,topsep=2.5pt,parsep=0pt]
+  \small
+  \item \textbf{叶凯}，赵波．基于遥操作示教与干预反馈的真实机器人强化学习方法．国家发明专利，公开号：\texttt{CN122851643A}（2026.10 公开，\textbf{第一发明人}，上海物智进化科技有限公司）．
+  \item 胡斌，杨民强，\textbf{叶凯}，黄奕齐，叶荫如，严浩秋．一种眼镜试戴系统．国家发明专利，授权公告号：\texttt{CN112418138B}．
+\end{enumerate}
+
+\newpage
+
+%---------- PUBLICATIONS (FULL LIST FOR SCREENING) ----------
+\section{论文与学术成果}
+
+{\small\sffamily\bfseries\color{accent} 一作 / 共同第一作者论文}
+\begin{enumerate}[label={[\arabic*]},leftmargin=1.8em,labelsep=0.45em,itemsep=2.5pt,topsep=2.5pt,parsep=0pt]
+  \footnotesize
+  \item \textbf{Kai Ye}, Songyang Ding, Hongru Zhang, Zewei Ye, Chengyang Dong, Kai Wang, Yanzhi Hua, Songyuan Wu, Jihai Xu, Jie Zhao, Bo Zhao. \textbf{RoboRookie: Benchmarking Embodied Manipulation in Realistic Hidden-State Search Tasks.} \href{https://arxiv.org/abs/2612.26252}{\textit{arXiv:2612.26252}}, 2026.
+
+  \item \textbf{Kai Ye}, Yifan Jin$^\dagger$, Qianhang Luo$^\dagger$, Hongru Zhang$^\dagger$, Jiedong Zhang, Shuyuan Hu, Song-Yuan Wu, Jihai Xu, Jie Zhao, Bo Zhao. \textbf{Evo-RL: Iterative Robot Reinforcement Learning from Selective Experience.} \href{https://arxiv.org/abs/2610.13345}{\textit{arXiv:2610.13345}}, 2026.
+
+  \item \textbf{Kai Ye$^*$}, Yuhang Wu$^*$, Shuyuan Hu, Junliang Li, Yongquan Chen, Rui Huang. \textbf{Gen2Real: Towards Demo-Free Dexterous Manipulation by Harnessing Generated Video.} \href{https://arxiv.org/abs/2509.14178}{\textit{arXiv:2509.14178}}, 2025.
+
+  \item \textbf{Kai Ye$^*$}, Junliang Li$^*$, Haolan Kang, Mingxuan Liang, Yuhang Wu, Zhenhua Liu, Huiping Zhuang, Rui Huang, Yongquan Chen. \textbf{Grasp What You Want: Embodied Dexterous Grasping System Driven by Your Voice.} \href{https://arxiv.org/abs/2412.10694}{\textit{arXiv:2412.10694}}, 2024.
+
+  \item \textbf{Kai Ye}, Yinru Ye, Minqiang Yang, Bin Hu. \textbf{Independent Encoder for Deep Hierarchical Unsupervised Image-to-Image Translation.} \href{https://arxiv.org/abs/2107.02494}{\textit{arXiv:2107.02494}}, 2021.
+\end{enumerate}
+
+\vspace{2pt}
+{\small\sffamily\bfseries\color{accent} 合作论文}
+\begin{enumerate}[label={[\arabic*]},start=6,leftmargin=1.8em,labelsep=0.45em,itemsep=2.5pt,topsep=2.5pt,parsep=0pt]
+  \footnotesize
+  \item Shuyuan Hu, Deng-Ke Wu, Yifan Jin, Qianhang Luo, Mingchen Ju, \textbf{Kai Ye}, Bo Zhao. \textbf{Learn the Task, Not the Schedule: Reducing Spurious Cross-Arm Coupling in Bimanual Imitation Learning (CTR).} \textbf{\textit{ICLR 2027}}, \href{https://arxiv.org/abs/2610.26507}{\textit{arXiv:2610.26507}}.
+
+  \item Tao Lin, Yuxin Du, Jiting Liu, Nuobei Zhu, Yunhe Li, Yuqian Fu, Yinxinyu Chen, Hongyi Cai, Zewei Ye, Bing Cheng, \textbf{Kai Ye}, Yiran Mao, Yilei Zhong, MingKang Dong, Junchi Yan, Gen Li, Bo Zhao. \textbf{Evo-Depth: A Lightweight Depth-Enhanced Vision-Language-Action Model.} \textbf{\textit{NeurIPS 2026 Poster}}, \href{https://arxiv.org/abs/2605.14950}{\textit{arXiv:2605.14950}}.
+
+  \item Shuyuan Hu$^*$, Tao Lin$^*$, \textbf{Kai Ye}, Tianwei Zhang. \textbf{LLM-Grounded Dynamic Task Planning with Hierarchical Temporal Logic for Human-Aware Multi-Robot Handover.} \textbf{\textit{IROS 2026}}, \href{https://arxiv.org/abs/2602.09472}{\textit{arXiv:2602.09472}}.
+
+  \item Chengyang Dong, Ze Chen, \textbf{Kai Ye}, Chutian Wang, Heng Xu, Wei Mo, Maomao Li, Jiayan Xu, Jiayuan Wu, Yihao Xiao, Linhua Ye, Zhonghua Peng, Ruize Han, Jialong Sun. \textbf{Dune: A Zeroth-Order Optimizer with Time-Conditioned Historical Error Regression for VLA Test-Time Adaptation.} \href{https://arxiv.org/abs/2611.25400}{\textit{arXiv:2611.25400}}, 2026.
+
+  \item Deng-Ke Wu, Yifan Jin, Yida Yang, Lei Qian, Zhaoye Zhou, Hongru Zhang, \textbf{Kai Ye}, Shuyuan Hu, Yiran Mao, Zewei Ye, Bo Zhao. \textbf{RoboScope Kit: Unified Interfaces for Fast and Scalable Embodied-AI Evaluation.} \href{https://arxiv.org/abs/2611.03850}{\textit{arXiv:2611.03850}}, 2026.
+
+  \item Chengyang Dong$^*$, Hokit Fung$^*$, \textbf{Kai Ye$^*$}, Xinyang Liu, Rui Huang, Adela S.M. Lau, Guosheng Yin, Bo Liu. \textbf{FU-Dual: Federated Unlearning via Dual Distillation.}
+
+  \item Minqiang Yang, Yinru Ye, \textbf{Kai Ye}, Wei Zhou, Xiping Hu, Bin Hu. \textbf{Retinal Vessel Segmentation in Medical Diagnosis using Multi-scale Attention Generative Adversarial Networks.} \textit{Mobile Networks and Applications}, 28(4): 1391--1401, 2023.
+
+  \item Minqiang Yang, Yinru Ye, \textbf{Kai Ye}, Xiping Hu, Bin Hu. \textbf{Retinal Vessel Segmentation Using Multi-scale Generative Adversarial Network with Class Activation Mapping.} \textit{10th EAI MobiHealth}, 95--105, 2021.
+
+  \item Kexin Sun, Yuelan Xin, Yunliang Qi, Meng Lou, \textbf{Kai Ye}, Yinru Ye. \textbf{CAGU-Net: Category Attention Guidance U-Net for Retinal Blood Vessel Segmentation.} \textit{17th IEEE CIS}, 2021.
+
+  \item Xinlong Chen, \textbf{Kai Ye}, WenCe Zhou. \textbf{Application of Artificial Intelligence in New Diagnostic and Therapeutic Pattern of Pancreatic Diseases and Its Advances.} \textit{Chinese Journal of Medical Physics}, 2022.
+\end{enumerate}
+
+\end{document}

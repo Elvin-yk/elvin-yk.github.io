@@ -27,4 +27,5 @@ resume/*.fls
 resume/*.fdb_latexmk
 resume/*.synctex.gz
 resume/main.pdf
+resume/main_zh.pdf
 

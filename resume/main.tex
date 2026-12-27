@@ -1,160 +1,154 @@
-\documentclass[letterpaper,11pt]{article}
+\documentclass[a4paper,10pt]{article}
 
-\usepackage[top=0.35in,bottom=0.4in,left=0.4in,right=0.4in]{geometry}
+\usepackage[top=0.42in,bottom=0.42in,left=0.48in,right=0.48in]{geometry}
 \usepackage{titlesec}
 \usepackage{enumitem}
-\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,urlcolor=accent,linkcolor=accent]{hyperref}
 \usepackage{tabularx}
+\usepackage[T1]{fontenc}
+
+\definecolor{accent}{HTML}{1B365D}
+\definecolor{muted}{HTML}{4A5568}
 
 \pagestyle{empty}
 \raggedbottom
-\raggedright
+\setlength{\parindent}{0pt}
 \setlength{\tabcolsep}{0pt}
+\linespread{1.08}
 
-% Section formatting matching original resume layout
 \titleformat{\section}
-  {\vspace{-4pt}\large\bfseries}
+  {\vspace{-3pt}\normalsize\bfseries\color{accent}}
   {}
   {0em}
   {}
-  [\titlerule\vspace{-4pt}]
+  [\color{accent}\titlerule\vspace{-3pt}]
 
-% Reusable resume helpers
-\newcommand{\resumeSubheading}[2]{%
-  \vspace{2pt}
+\titlespacing*{\section}{0pt}{8.5pt}{4pt}
+
+\newcommand{\entryHeader}[3]{%
+  \vspace{2.5pt}
   \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
-    \textbf{#1} & \small\textbf{#2} \\
+    {\small\bfseries #1} & {\footnotesize\bfseries #3} \\
+    {\footnotesize\textit{\color{muted}#2}} & \\
   \end{tabular*}\vspace{-1pt}
 }
 
-\newcommand{\resumeProjectHeading}[2]{%
-  \vspace{4pt}
-  \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
-    \small\textbf{#1} & \small\textbf{#2} \\
-  \end{tabular*}\vspace{-4pt}
-}
-
-\newenvironment{resumeItemList}{%
-  \begin{itemize}[leftmargin=24pt,labelsep=5.5pt,itemsep=2pt,topsep=3pt,parsep=0pt,label={\raisebox{0.25ex}{\tiny$\bullet$}}]
+\newenvironment{resumeList}{%
+  \begin{itemize}[leftmargin=1.3em,labelsep=0.45em,itemsep=2pt,topsep=2.5pt,parsep=0pt,label={\raisebox{0.15ex}{\tiny\color{accent}$\bullet$}}]
   \small
 }{%
-  \end{itemize}\vspace{-2pt}
+  \end{itemize}\vspace{1pt}
 }
 
 \begin{document}
 
 %---------- HEADER ----------
 \begin{center}
-  \vspace*{-12pt}
-  {\Huge\scshape kai ye}\\[6pt]
-  \small
-  Tel:(+86) 18559228224 $|$
-  Email: kaiye1@link.cuhk.edu.cn $|$
-  Website: \href{https://elvin-yk.github.io/kaiye.github.io/}{https://elvin-yk.github.io/kaiye.github.io/}
+  \vspace*{-8pt}
+  {\LARGE\bfseries\scshape Kai Ye}\\[4pt]
+  {\footnotesize
+    (+86) 185-5922-8224 \ $|$ \
+    \href{mailto:kaiye1@link.cuhk.edu.cn}{kaiye1@link.cuhk.edu.cn} \ $|$ \
+    \href{https://github.com/Elvin-yk}{GitHub (1,450+ Stars)} \ $|$ \
+    \href{https://huggingface.co/datasets/MINT-SJTU/RW-RL-Dataset}{Hugging Face (810K+ Downloads)} \ $|$ \
+    \href{https://scholar.google.com/citations?user=g90pENYAAAAJ}{Scholar} \ $|$ \
+    \href{https://elvin-yk.github.io/kaiye.github.io/}{Website}
+  }
 \end{center}
-\vspace{-8pt}
+\vspace{-6pt}
 
 %---------- EDUCATION ----------
 \section{EDUCATION}
 
-\resumeSubheading{The Chinese University of Hong Kong, Shenzhen}{Jan. 2024 - Now}
-{\small\textit{Master of Philosophy, \textbf{Major:} Computer and Information Engineering, \textbf{Supervisor:} Prof. Rui Huang}}\\[2pt]
-{\small\textit{Research Assistant, Shenzhen Institute of Artificial Intelligence and Robotics}}\\[2pt]
+\entryHeader{The Chinese University of Hong Kong, Shenzhen}{M.Phil in Computer \& Information Engineering \ $\cdot$ \ Supervisor: Prof. Rui Huang}{Jan. 2024 -- Jan. 2026}
+{\small Research Assistant at Shenzhen Institute of Artificial Intelligence and Robotics (AIRS); Research Focus: Dexterous Manipulation.}\par\vspace{2pt}
 
-\resumeSubheading{Lanzhou University}{Sep. 2018 - Jul. 2022}
-{\small\textit{Bachelor of Science, \textbf{Major:} Computer Science \& Technology, \textbf{Supervisor:} Prof. Minqiang Yang}}\\[2pt]
-{\small\textit{Research Assistant, UAIS Lab}}
+\entryHeader{Lanzhou University}{B.S. in Computer Science \& Technology \ $\cdot$ \ Supervisor: Prof. Minqiang Yang}{Sep. 2018 -- Jul. 2022}
+{\small Research Assistant at UAIS Lab; Research Focus: Image Generation.}
 
-%---------- PUBLICATION/PREPRINTS ----------
-\section{PUBLICATION/PREPRINTS}
-\begin{enumerate}[label={[ \arabic* ]},leftmargin=24pt,labelsep=5.5pt,itemsep=4pt,topsep=6pt,parsep=0pt]
-  \item \textbf{Kai Ye$^*$}, Yuhang Wu$^*$, Shuyuan Hu, Junliang Li, Meng Liu, Yongquan Chen, Rui Huang. Gen2Real: Towards Demo-Free Dexterous Manipulation by Harnessing Generated Video. In \textit{arXiv:2509.14178}\\
-  \textit{Submitted to ICRA 2026.}
+%---------- RESEARCH & WORK EXPERIENCE ----------
+\section{RESEARCH \& WORK EXPERIENCE}
 
-  \item Junliang Li$^*$, \textbf{Kai Ye$^*$}, Haolan Kang, Mingxuan Liang, Yuhang Wu, Zhenhua Liu, Huiping Zhuang, Rui Huang, Yongquan Chen. Grasp What You Want: Embodied Dexterous Grasping System Driven by Your Voice. In \textit{arXiv:2412.10694}\\
-  \textit{Major revision at Journal of Field Robotics.}
+\entryHeader{School of AI, Shanghai Jiao Tong University \ $\cdot$ \ MINT Lab}{Research Assistant (RA) \ $\cdot$ \ Supervisor: Prof. Bo Zhao}{Jan. 2026 -- Present}
+\begin{resumeList}
+  \item \textbf{Evo-RL (First Author \ $|$ \ \href{https://github.com/MINT-SJTU/Evo-RL}{GitHub 882 Stars})}: Proposed an iterative real-world RL framework with human interventions and advantage-guided selective experience reuse (\href{https://arxiv.org/abs/2610.13345}{arXiv:2610.13345}), lifting ASR over RECAP by \textbf{30.46\%}.
+  \item \textbf{RW-RL-Dataset (\href{https://huggingface.co/datasets/MINT-SJTU/RW-RL-Dataset}{Hugging Face 780,000+ Downloads})}: Co-released one of the first \textbf{1,000+ hour} multi-embodiment real-world RL datasets (9 scene domains, 30+ task templates) capturing success, failure, and human-recovery trajectories (with \href{https://huggingface.co/datasets/BodenAI/RW-RL-HIL-Dataset}{RW-RL-HIL-Dataset}), widely covered by robotics media.
+  \item \textbf{RoboClaw (\href{https://github.com/MINT-SJTU/RoboClaw}{GitHub 570 Stars})}: Open-source embodied AI assistant uniting conversational workflows and a web dashboard across robot calibration, teleoperation, data collection, training, and deployment.
+  \item \textbf{Multi-Embodiment Real-Robot RL Systems}: Led VR teleoperation, real-world RL closed-loop deployment, and simulation infrastructure across SO-101, AgileX PiPER, and ARX X5 (First-Inventor Patent \texttt{CN122851643A}).
+\end{resumeList}
 
-  \item \textbf{Kai Ye}, Yinru Ye, Minqiang Yang, Bin Hu. Independent Encoder for Deep Hierarchical Unsupervised Image-to-Image Translation. In \textit{arXiv:2107.02494}
+\entryHeader{Boden AI (Shanghai Evomind Technology Co., Ltd.), Shanghai}{Research Assistant (RA)}{Nov. 2026 -- Present}
+\begin{resumeList}
+  \item \textbf{RoboRookie (First Author \ $|$ \ \href{https://github.com/Elvin-yk/RoboRookie}{GitHub})}: Created an agent-first embodied manipulation benchmark for realistic hidden-state physical search (\href{https://arxiv.org/abs/2612.26252}{arXiv:2612.26252}).
+  \item \textbf{MySky (\href{https://github.com/MINT-SJTU/MySky}{GitHub} \ $|$ \ \href{https://mint-sjtu.github.io/MySky/}{Project Page} \ $|$ \ \href{https://huggingface.co/collections/syding9/mysky-6b2a9ead38ca2fa26bff670f}{Hugging Face})}: Open-source 9B local full-duplex real-time voice desktop agent featuring act-while-speaking barge-in and single-GPU vLLM serving (\textbf{400+ likes \& saves} on Xiaohongshu).
+\end{resumeList}
 
-  \item Minqiang Yang, Yinru Ye, \textbf{Kai Ye}, Wei Zhou, Xiping Hu, Bin Hu. Retinal Vessel Segmentation in Medical Diagnosis using Multi-scale Attention Generative Adversarial Networks.\\
-  \textit{The Journal of Mobile Networks and Applications}
+\entryHeader{YITU Technology, Shanghai}{Algorithm Engineer (Full-Time), Autonomous Driving}{Jul. 2022 -- Jun. 2023}
+\begin{resumeList}
+  \item \textbf{Autonomous Driving Motion Prediction}: Worked on data augmentation, network architecture optimization, and loss function design for trajectory prediction models.
+  \item \textbf{Mapless Driving}: Built road-network structure prediction data pipelines and ran controlled experiments on data diversity and density.
+\end{resumeList}
 
-  \item Minqiang Yang, Yinru Ye, \textbf{Kai Ye}, Xiping Hu, Bin Hu. Retinal Vessel Segmentation Using Multi-scale Generative Adversarial Network with Class Activation Mapping.\\
-  \textit{The 10th EAI International Conference on Wireless Mobile Communication and Healthcare, 2021.}
+%---------- MEDIA COVERAGE & INVITED TALKS ----------
+\section{MEDIA COVERAGE \& INVITED TALKS}
+\begin{resumeList}
+  \item \textbf{CCTV-2 Finance --- \textit{Economic Information Broadcast} (May 2026)}: Interviewed on national television on embodied AI algorithms and robotics industry progress.
+  \item \textbf{BRTV Beijing Satellite TV --- \textit{Good Morning Beijing} (Mar. 2026)}: Interviewed on the shift of embodied AI agents toward physical-world execution.
+  \item \textbf{CCTV News Live Broadcast (Nov. 2024, China Hi-Tech Fair)}: Featured live demonstrating the voice-driven dexterous grasping system.
+  \item \textbf{BAAI ``Xiakexing'' OpenClaw Summit (Mar./Apr. 2026)}: Invited speaker sharing embodied AI agent and RoboClaw deployment practices, covered by Sina and Tencent News.
+\end{resumeList}
 
-  \item Bin Hu, Minqiang Yang, \textbf{Kai Ye}, Yiqi Huang, Yinru Ye, Haoqiu Yan. A kind of Eyeglasses Try-On System\\
-  \textit{The National Invention Patent (publication number: CN112418138B)}
-
-  \item Software Copyright: Lottery system for the right to use underground parking spaces \textbf{(first student author)}
-
-  \item Kexin Sun, Yuelan Xin, Yunliang Qi, Meng Lou, \textbf{Kai Ye}, Yinru Ye. CAGU-Net: Category Attention Guidance U-Net for Retinal Blood Vessel Segmentation.\\
-  \textit{17th International Conference on Computational Intelligence and Security (CIS). IEEE.}
-
-  \item Xinlong Chen, \textbf{Kai Ye}, WenCe Zhou. Application of artificial intelligence in new diagnostic and therapeutic pattern of pancreatic diseases and its advances.\\
-  \textit{Chinese Journal of Medical Physics, 2022.}
+%---------- PATENTS ----------
+\section{PATENTS}
+\begin{enumerate}[label={[\arabic*]},leftmargin=1.8em,labelsep=0.45em,itemsep=2pt,topsep=2.5pt,parsep=0pt]
+  \small
+  \item \textbf{Kai Ye}, Bo Zhao. \textit{Real-World Robot Reinforcement Learning Method Based on Teleoperation Demonstrations and Intervention Feedback.} National Invention Patent, Pub. No. \texttt{CN122851643A} (Oct. 2026; \textbf{First Inventor}, Shanghai Evomind Technology Co., Ltd.).
+  \item Bin Hu, Minqiang Yang, \textbf{Kai Ye}, Yiqi Huang, Yinru Ye, Haoqiu Yan. \textit{An Eyeglasses Try-On System.} National Invention Patent, Granted No. \texttt{CN112418138B}.
 \end{enumerate}
-
-%---------- WORK EXPERIENCE ----------
-\section{WORK EXPERIENCE}
-
-\resumeSubheading{Algorithm Engineer, YITU, Shanghai}{Jul. 2022 - Jun. 2023}
-\vspace{-4pt}
-\resumeProjectHeading{Autonomous Driving Motion Prediction}{Jul. 2022 - Dec. 2022}
-\begin{resumeItemList}
-  \item To improve the overall performance of the prediction model, I followed most of the relevant papers and implemented approaches, such as data augmentation, network architecture optimization, and loss function design, that were known to benefit the current network module. The final performance index was 10\% lower than the benchmark experiment (lower is better) and the model successfully solved 44.05\% of the road test problems in the actual scene.
-\end{resumeItemList}
-
-\resumeProjectHeading{Mapless Driving}{Jan. 2023 - Jun 2023}
-\begin{resumeItemList}
-  \item Mainly responsible for the data engineering part of road network structure prediction. Focus on designing experiments to improve performance from the perspective of data dimensions. While ensuring data accuracy and pipeline efficiency, explore the impact of data diversity, density, and other aspects on performance.
-\end{resumeItemList}
 
 \newpage
 
-%---------- DEVELOPMENT EXPERIENCE ----------
-\section{DEVELOPMENT EXPERIENCE}
+%---------- PUBLICATIONS (FULL LIST FOR SCREENING) ----------
+\section{PUBLICATIONS \& PREPRINTS}
 
-\resumeProjectHeading{Voice-Controlled Dexterous Grasping System}{Sep. 2024 - Dec. 2024}
-\begin{resumeItemList}
-  \item Dexterous-hand grasping system that executes natural-language voice commands to find and grasp specified objects.
-  \item Live demoed and \textbf{featured on CCTV} during the 2024 China International Hi-Tech Fair.
-\end{resumeItemList}
+{\small\bfseries\color{accent} First-Author / Co-First-Author Papers}
+\begin{enumerate}[label={[\arabic*]},leftmargin=1.8em,labelsep=0.45em,itemsep=2.5pt,topsep=2.5pt,parsep=0pt]
+  \footnotesize
+  \item \textbf{Kai Ye}, Songyang Ding, Hongru Zhang, Zewei Ye, Chengyang Dong, Kai Wang, Yanzhi Hua, Songyuan Wu, Jihai Xu, Jie Zhao, Bo Zhao. \textbf{RoboRookie: Benchmarking Embodied Manipulation in Realistic Hidden-State Search Tasks.} \href{https://arxiv.org/abs/2612.26252}{\textit{arXiv:2612.26252}}, 2026.
 
-\resumeProjectHeading{Online Class Auto-Directing System {\normalfont $|$ \href{https://gitee.com/elvinyk/class_platform}{https://gitee.com/elvinyk/class\_platform}}}{Jul. 2024 - Aug. 2024}
-\begin{resumeItemList}
-  \item Automatically switches among teacher, slides, and classroom views by analyzing behaviors of professors and students.
-  \item Provides hands-free, steady online-teaching production with rule-based scene understanding and multi-camera control.
-\end{resumeItemList}
+  \item \textbf{Kai Ye}, Yifan Jin$^\dagger$, Qianhang Luo$^\dagger$, Hongru Zhang$^\dagger$, Jiedong Zhang, Shuyuan Hu, Song-Yuan Wu, Jihai Xu, Jie Zhao, Bo Zhao. \textbf{Evo-RL: Iterative Robot Reinforcement Learning from Selective Experience.} \href{https://arxiv.org/abs/2610.13345}{\textit{arXiv:2610.13345}}, 2026.
 
-\resumeProjectHeading{CVPR 2024 Autonomous Driving Competition {\normalfont $|$ \href{https://opendrivelab.com/challenge2024}{https://opendrivelab.com/challenge2024}}}{Mar. 2024 - Jun. 2024}
-\begin{resumeItemList}
-  \item Multi-View 3D Visual Grounding (MV3DVG) track; \textbf{placed 5/64} representing the laboratory.
-\end{resumeItemList}
+  \item \textbf{Kai Ye$^*$}, Yuhang Wu$^*$, Shuyuan Hu, Junliang Li, Yongquan Chen, Rui Huang. \textbf{Gen2Real: Towards Demo-Free Dexterous Manipulation by Harnessing Generated Video.} \href{https://arxiv.org/abs/2509.14178}{\textit{arXiv:2509.14178}}, 2025.
 
-\resumeProjectHeading{Eye tracker host computer development}{Dec. 2020 - Sept. 2021}
-\begin{resumeItemList}
-  \item Developed a host computer system capable of reading and storing eye movement and facial expression data that are synchronously captured by a depth camera and eye tracker. This system has been used in the UAIS Lab.
-\end{resumeItemList}
+  \item \textbf{Kai Ye$^*$}, Junliang Li$^*$, Haolan Kang, Mingxuan Liang, Yuhang Wu, Zhenhua Liu, Huiping Zhuang, Rui Huang, Yongquan Chen. \textbf{Grasp What You Want: Embodied Dexterous Grasping System Driven by Your Voice.} \href{https://arxiv.org/abs/2412.10694}{\textit{arXiv:2412.10694}}, 2024.
 
-\resumeProjectHeading{Multimodal open dataset MODMA website {\normalfont $|$ \textit{\href{http://modma.lzu.edu.cn/}{http://modma.lzu.edu.cn/}}}}{Nov. 2019 - Feb. 2020}
-\begin{resumeItemList}
-  \item Developed a website to host a public dataset of emotions for UAIS labs.
-\end{resumeItemList}
+  \item \textbf{Kai Ye}, Yinru Ye, Minqiang Yang, Bin Hu. \textbf{Independent Encoder for Deep Hierarchical Unsupervised Image-to-Image Translation.} \href{https://arxiv.org/abs/2107.02494}{\textit{arXiv:2107.02494}}, 2021.
+\end{enumerate}
 
-\resumeProjectHeading{Lottery system for the right of underground parking}{Mar. 2019 - Oct. 2019}
-\begin{resumeItemList}
-  \item Implemented a lottery system to allocate parking spaces for new apartments to teachers. The system has conducted an open lottery on site.
-\end{resumeItemList}
+\vspace{2pt}
+{\small\bfseries\color{accent} Co-Authored Papers}
+\begin{enumerate}[label={[\arabic*]},start=6,leftmargin=1.8em,labelsep=0.45em,itemsep=2.5pt,topsep=2.5pt,parsep=0pt]
+  \footnotesize
+  \item Shuyuan Hu, Deng-Ke Wu, Yifan Jin, Qianhang Luo, Mingchen Ju, \textbf{Kai Ye}, Bo Zhao. \textbf{Learn the Task, Not the Schedule: Reducing Spurious Cross-Arm Coupling in Bimanual Imitation Learning (CTR).} \textbf{\textit{ICLR 2027}}, \href{https://arxiv.org/abs/2610.26507}{\textit{arXiv:2610.26507}}.
 
-%---------- OTHERS ----------
-\section{OTHERS}
-\begin{itemize}[leftmargin=27pt,labelsep=5.5pt,itemsep=5pt,topsep=6pt,parsep=0pt,label={\raisebox{0.25ex}{\tiny$\bullet$}}]
-  \small
-  \item Strong coding skills with deep expertise in Python and modern ML tooling.
-  \item Able to independently design, implement, and optimize deep-learning model architectures end-to-end (from data pipelines to training, evaluation, and performance tuning).
-  \item Extensive hands-on experience with Linux.
-  \item I have a competent command of English, as evidenced by an IELTS score of 6.5
-  \item I enjoy playing basketball in my leisure time.
-\end{itemize}
+  \item Tao Lin, Yuxin Du, Jiting Liu, Nuobei Zhu, Yunhe Li, Yuqian Fu, Yinxinyu Chen, Hongyi Cai, Zewei Ye, Bing Cheng, \textbf{Kai Ye}, Yiran Mao, Yilei Zhong, MingKang Dong, Junchi Yan, Gen Li, Bo Zhao. \textbf{Evo-Depth: A Lightweight Depth-Enhanced Vision-Language-Action Model.} \textbf{\textit{NeurIPS 2026 Poster}}, \href{https://arxiv.org/abs/2605.14950}{\textit{arXiv:2605.14950}}.
+
+  \item Shuyuan Hu$^*$, Tao Lin$^*$, \textbf{Kai Ye}, Tianwei Zhang. \textbf{LLM-Grounded Dynamic Task Planning with Hierarchical Temporal Logic for Human-Aware Multi-Robot Handover.} \textbf{\textit{IROS 2026}}, \href{https://arxiv.org/abs/2602.09472}{\textit{arXiv:2602.09472}}.
+
+  \item Chengyang Dong, Ze Chen, \textbf{Kai Ye}, Chutian Wang, Heng Xu, Wei Mo, Maomao Li, Jiayan Xu, Jiayuan Wu, Yihao Xiao, Linhua Ye, Zhonghua Peng, Ruize Han, Jialong Sun. \textbf{Dune: A Zeroth-Order Optimizer with Time-Conditioned Historical Error Regression for VLA Test-Time Adaptation.} \href{https://arxiv.org/abs/2611.25400}{\textit{arXiv:2611.25400}}, 2026.
+
+  \item Deng-Ke Wu, Yifan Jin, Yida Yang, Lei Qian, Zhaoye Zhou, Hongru Zhang, \textbf{Kai Ye}, Shuyuan Hu, Yiran Mao, Zewei Ye, Bo Zhao. \textbf{RoboScope Kit: Unified Interfaces for Fast and Scalable Embodied-AI Evaluation.} \href{https://arxiv.org/abs/2611.03850}{\textit{arXiv:2611.03850}}, 2026.
+
+  \item Chengyang Dong$^*$, Hokit Fung$^*$, \textbf{Kai Ye$^*$}, Xinyang Liu, Rui Huang, Adela S.M. Lau, Guosheng Yin, Bo Liu. \textbf{FU-Dual: Federated Unlearning via Dual Distillation.}
+
+  \item Minqiang Yang, Yinru Ye, \textbf{Kai Ye}, Wei Zhou, Xiping Hu, Bin Hu. \textbf{Retinal Vessel Segmentation in Medical Diagnosis using Multi-scale Attention Generative Adversarial Networks.} \textit{Mobile Networks and Applications}, 28(4): 1391--1401, 2023.
+
+  \item Minqiang Yang, Yinru Ye, \textbf{Kai Ye}, Xiping Hu, Bin Hu. \textbf{Retinal Vessel Segmentation Using Multi-scale Generative Adversarial Network with Class Activation Mapping.} \textit{10th EAI MobiHealth}, 95--105, 2021.
+
+  \item Kexin Sun, Yuelan Xin, Yunliang Qi, Meng Lou, \textbf{Kai Ye}, Yinru Ye. \textbf{CAGU-Net: Category Attention Guidance U-Net for Retinal Blood Vessel Segmentation.} \textit{17th IEEE CIS}, 2021.
+
+  \item Xinlong Chen, \textbf{Kai Ye}, WenCe Zhou. \textbf{Application of Artificial Intelligence in New Diagnostic and Therapeutic Pattern of Pancreatic Diseases and Its Advances.} \textit{Chinese Journal of Medical Physics}, 2022.
+\end{enumerate}
 
 \end{document}
