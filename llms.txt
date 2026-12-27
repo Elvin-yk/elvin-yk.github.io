@@ -22,7 +22,7 @@
   - RW-RL-Dataset (Hugging Face 780,000+ Downloads): Co-released 1,000+ hour multi-embodiment real-world RL dataset (9 domains, 30+ task templates, with RW-RL-HIL-Dataset) recording success, failure, and human-recovery trajectories.
   - RoboClaw (GitHub 570 Stars): Open-source embodied AI assistant uniting conversational workflows and a web dashboard across calibration, teleoperation, data collection, training, and rollout.
   - Multi-embodiment real-robot RL deployment, VR teleoperation, and simulation infrastructure (First-Inventor Patent CN122851643A).
-- Boden AI (Shanghai Evomind Technology Co., Ltd.) — Research Assistant (2026.11 – Present), Shanghai.
+- Boden AI — Research Assistant (2026.11 – Present), Shanghai.
   - RoboRookie (First Author | GitHub): Agent-first embodied manipulation benchmark for realistic hidden-state physical search (arXiv:2612.26252).
   - MySky (GitHub / Project Page / Hugging Face): Open-source 9B local full-duplex real-time voice desktop agent featuring act-while-speaking barge-in and single-GPU vLLM serving (400+ likes & saves on Xiaohongshu).
 - YITU Technology — Algorithm Engineer (Full-Time), Autonomous Driving (2022.07 – 2023.06), Shanghai.
