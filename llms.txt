@@ -8,9 +8,9 @@
 - GitHub: https://github.com/Elvin-yk
 - Hugging Face: https://huggingface.co/datasets/MINT-SJTU/RW-RL-Dataset
 - Google Scholar: https://scholar.google.com/citations?user=g90pENYAAAAJ
-- Homepage: https://elvin-yk.github.io/kaiye.github.io/
-- Resume (EN): https://elvin-yk.github.io/kaiye.github.io/assets/Kye_s_Resume.pdf
-- Resume (ZH): https://elvin-yk.github.io/kaiye.github.io/assets/Kye_s_Resume_zh.pdf
+- Homepage: https://elvin-yk.github.io/
+- Resume (EN): https://elvin-yk.github.io/assets/Kye_s_Resume.pdf
+- Resume (ZH): https://elvin-yk.github.io/assets/Kye_s_Resume_zh.pdf
 
 ## Education
 - The Chinese University of Hong Kong, Shenzhen — M.Phil., Computer & Information Engineering (2024.01 – 2026.01), Advisor: Prof. Rui Huang, Research Assistant at AIRS. Focus: Dexterous Manipulation.
